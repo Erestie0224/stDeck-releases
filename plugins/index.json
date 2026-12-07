@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "plugins": [
+    {
+      "id": "upbit",
+      "name": "업비트 시세",
+      "version": "1.0.0",
+      "description": "업비트 원화 마켓의 코인 시세와 24시간 등락률을 보여줘요. 오르면 빨강, 내리면 파랑이에요.",
+      "icon": "🪙",
+      "author": "stDeck",
+      "minAgent": "0.1.0",
+      "sha256": "e21df428b9076b61c684ecb9850b4a96b4e255913c64d13d8b52f1c2639a6af8",
+      "size": 3182,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/upbit/upbit-1.0.0.zip",
+      "signature": "MEUCIQCiU9fK6fgEO79yoUnACh7VIR0M/PdlMvu0p8H1FUyOXAIgNK0qAFjXfrzSrHTTb2iEwYUlQwMg/LglguNSMg4WX48="
+    }
+  ],
+  "updated": "2026-12-07T09:05:31Z"
+}
