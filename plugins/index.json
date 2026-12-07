@@ -2,6 +2,224 @@
   "schema": 1,
   "plugins": [
     {
+      "id": "camera",
+      "name": "카메라",
+      "version": "1.0.0",
+      "description": "IP 카메라(RTSP)의 실시간 영상과 주소로 받는 사진·웹캠 스냅샷 위젯. 카메라는 PC가 ffmpeg로 받아 위젯이 화면에 있을 때만 돌리고, 카메라 주소와 비밀번호는 이 PC에만 있어요.",
+      "icon": "📹",
+      "author": "stDeck",
+      "minAgent": "0.2.0",
+      "sha256": "13c47ebc1e6f5f4f4266b18f6b81e1226f8b1e34c6e618a28efb5f63bab69b10",
+      "size": 50260,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/camera/camera-1.0.0.zip",
+      "signature": "MEUCIG5R+3H4VyMxXTHuAUYr5pZfnbPmPjDE+CK7fw8ag188AiEArPx/e1zLoFFHizjwuw/hbXonOUnHmmodgrBkI2XHVF0="
+    },
+    {
+      "id": "clipboard-history",
+      "name": "클립보드 기록",
+      "version": "1.0.0",
+      "description": "PC(Windows)에서 최근 복사한 텍스트 10개를 폰에 보여주고, 탭하면 다시 복사하거나 붙여넣어요. 메모리에만 두고, 비공개로 표시된 복사는 건너뛰어요. 위젯에서 켜기 전에는 아무것도 기록하지 않아요.",
+      "icon": "📋",
+      "author": "stDeck",
+      "minAgent": "0.2.0",
+      "sha256": "6dd1e25c725fe3493917cb8464702e99f6fb9f3acc13c195320c2784f6c2ff0b",
+      "size": 13101,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/clipboard-history/clipboard-history-1.0.0.zip",
+      "signature": "MEUCIEa2R++jYkunJV/PsS/dAOPdXlax48KeqWRWKmheVBBkAiEAmfko7ECHUcJCunA1RpvmX2FDFuMTgCBKoIWnQNZyFFE=",
+      "permissions": [
+        "clipboard-read",
+        "clipboard-write",
+        "input"
+      ],
+      "platforms": [
+        "windows"
+      ]
+    },
+    {
+      "id": "dev-tools",
+      "name": "개발 도구",
+      "version": "1.0.0",
+      "description": "Docker·Podman 컨테이너, PC에서 명령을 돌려 보여주는 위젯, 빌드·테스트 작업, 개발 서버, Windows 서비스, GitHub 워크플로, 스크립트 패드를 폰에서 다뤄요.",
+      "icon": "🛠️",
+      "author": "stDeck",
+      "minAgent": "0.2.0",
+      "sha256": "dee26f8b3412b78f4c4834ce5919a5c7fc0ed4d6c3494490ef7e450398ba8b64",
+      "size": 55116,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/dev-tools/dev-tools-1.0.0.zip",
+      "signature": "MEQCIHH03Hbg+FGBg/dBVXsk5PRpQnD9KIjFgC0atskow67oAiAJEa7EMM/6STSkUkbCL2wX6ovn6iepI5FeK6FTEnk3rw==",
+      "permissions": [
+        "commands",
+        "control-deck"
+      ]
+    },
+    {
+      "id": "discord",
+      "name": "디스코드",
+      "version": "1.0.0",
+      "description": "PC의 Discord 앱과 연결해요: 참여 중인 음성 채널과 참여자, 마이크·소리 끄기, 채널 참여, 사운드보드, 화면 공유, 읽기 전용 채팅, 최근 DM·멘션. Discord 개발자 앱의 클라이언트 ID와 시크릿이 필요하고, 로그인 정보와 메시지는 이 PC에만 있어요.",
+      "icon": "💬",
+      "author": "stDeck",
+      "minAgent": "0.2.0",
+      "sha256": "4f5e45ce0484a106a007542727023d26add7e0a8c839dde896d38859cefbd88e",
+      "size": 212528,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/discord/discord-1.0.0.zip",
+      "signature": "MEUCIQC7mmPwYdptFyeYS6ZPX5qVk0JWYXKcSd5rXf3KfGSnxAIgQLqL5Ku933wZlOrDksVQaA/BwohFWnGnnLHrQ+kLybs=",
+      "permissions": [
+        "control-deck"
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "version": "1.0.0",
+      "description": "GitHub 위젯: 리뷰 요청, CI 상태가 붙은 내 PR, 읽지 않은 알림, 공개 저장소의 스타 수와 변화. PR 위젯은 이 PC에 GitHub CLI(gh)가 설치되어 로그인(gh auth login)되어 있어야 해요. 자동화 규칙에 'CI가 실패하면', '리뷰 요청이 오면' 조건을 더해요.",
+      "icon": "🐙",
+      "author": "stDeck",
+      "minAgent": "0.2.0",
+      "sha256": "45d9062fe8ed7475fba00da93298709b51d0d15f06a61d4283da37d5f03888ad",
+      "size": 45359,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/github/github-1.0.0.zip",
+      "signature": "MEUCIQDfjzr4XlFqUiKqKNALsniPtQUulnIPqWyKJXHzDlhqKgIgOw7knUFqZ7hYusnFyiY0fVKGs5qx+u6HbiQMF9JHQk8=",
+      "permissions": [
+        "commands"
+      ]
+    },
+    {
+      "id": "home-assistant",
+      "name": "홈 어시스턴트",
+      "version": "1.0.0",
+      "description": "Home Assistant의 조명·스위치·센서·잠금장치를 폰에서 보고 탭해서 켜고 끄며, Home Assistant 대시보드를 패널에 그대로 띄워요. 토큰은 이 PC에만 있어요.",
+      "icon": "🏠",
+      "author": "stDeck",
+      "minAgent": "0.2.0",
+      "sha256": "d8093ce9bac745857a9060c3ec751e6935ff033c442bad8d4abc01737e7ba96a",
+      "size": 44161,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/home-assistant/home-assistant-1.0.0.zip",
+      "signature": "MEUCIDhtNfQ4/wQBPJzpY2dxoqi6XFbnYJmJw67UrxLOFt+eAiEAuKfoENAhqgm4Hez/f8ekjvunDnvJT9QQPsCLwK2LEQE="
+    },
+    {
+      "id": "lyrics",
+      "name": "가사",
+      "version": "1.0.0",
+      "description": "PC에서 재생 중인 노래의 가사를 부르는 줄에 맞춰 보여줘요. 위젯 옵션에서 찾기를 켜면 PC가 LRCLIB(무료, 계정 없음)에 곡 제목·가수·앨범·길이만 보내 가사를 찾아요. 줄을 누르면 그 부분부터 재생돼요.",
+      "icon": "🎤",
+      "author": "stDeck",
+      "minAgent": "0.2.0",
+      "sha256": "ea8a5dbb0446f089a44587bef9cd6854193090d102c7f30e2a37ae998e9870a1",
+      "size": 27430,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/lyrics/lyrics-1.0.0.zip",
+      "signature": "MEUCIQCTHTnYo5q3Xhl774YO/bDitNVWHqINMQkMnx534uzyNgIgSHzB4utZFJQv3XYn6c+GDqKpzWNCPBgrImjKJFmZo4w=",
+      "permissions": [
+        "media-control"
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "주식·환율·코인",
+      "version": "1.0.0",
+      "description": "관심 종목 시세와 분봉 차트(국내 주식·지수는 네이버, 미국·홍콩·중국 주식도), 원화 환율과 30일 추이(ECB), 암호화폐 가격과 7일 추이(CoinGecko). 시세는 PC가 받아 오고 폰은 숫자만 받아요.",
+      "icon": "📈",
+      "author": "stDeck",
+      "minAgent": "0.2.0",
+      "sha256": "d6e82cb263c69200d2bca54d3f3054afd6ee24810d720c3b0ecdf7778b879f00",
+      "size": 46815,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/markets/markets-1.0.0.zip",
+      "signature": "MEQCIEBsat2USh7N9BGFMvvuzsDv9Zu0mU2hEAWU61ZGkMb8AiAFQdnUjlpvyv6MYMJz2d/tx8zTtL0grrEvk3uRNCr8TA=="
+    },
+    {
+      "id": "mqtt",
+      "name": "MQTT",
+      "version": "1.0.0",
+      "description": "PC가 MQTT 브로커에 연결해 토픽 메시지를 푸시 값으로 만들고(푸시 값 위젯·자동화 규칙에서 사용), MQTT 위젯에서 PC에 설정한 버튼·토글·슬라이더 동작을 보내요. 브로커 주소·계정·토픽은 이 PC에만 있어요.",
+      "icon": "🛰️",
+      "author": "stDeck",
+      "minAgent": "0.2.0",
+      "sha256": "a2549a87b20a3df698f5a4f7e431e84f842a9dc66fc3e0687c1c9d00d8fdbe39",
+      "size": 51185,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/mqtt/mqtt-1.0.0.zip",
+      "signature": "MEUCIQDskd/QMJoRHpj+WsY1kk9Az5mZLsQugdyEKBPIG5KHQAIgKT3ymWJWsBzNR09d3jAlAOyd65kUzlgATptbx0HOMpQ=",
+      "permissions": [
+        "pushed-values"
+      ]
+    },
+    {
+      "id": "news",
+      "name": "뉴스",
+      "version": "1.0.0",
+      "description": "RSS·Atom 뉴스 피드의 헤드라인을 폰에 보여줘요. 피드는 이 PC가 15분에 한 번까지만 가져오고, 주소는 PC에만 있어요. 켜 두면 헤드라인을 탭해 PC 브라우저에서 기사를 열어요.",
+      "icon": "📰",
+      "author": "stDeck",
+      "minAgent": "0.2.0",
+      "sha256": "a5373f5ff978806872ec460bf64e474510aa3395f12ff542b31d206bb44c8f84",
+      "size": 43517,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/news/news-1.0.0.zip",
+      "signature": "MEUCIDVGPTcE++/tNIctZ+JL5n2648Cx8g+NaplrO9b5CJv5AiEA2sIzY2F2sXwSSWRdS6lRm1ythPEMcMtTxEr6fbuF3OM=",
+      "permissions": [
+        "launch"
+      ]
+    },
+    {
+      "id": "obs",
+      "name": "OBS 스튜디오",
+      "version": "1.0.0",
+      "description": "OBS Studio의 방송·녹화 상태와 타이머, 장면 전환, 믹서·소스·리플레이 버퍼·장면 전환 효과·가상 카메라 제어(obs-websocket 5). On air 위젯, 자동화 규칙 'OBS가 방송하거나 녹화 중이면', '마이크 끄기, 카메라 끄기'의 가상 카메라도 이 플러그인이 맡아요. 주소와 비밀번호는 이 PC에만 있어요.",
+      "icon": "🎬",
+      "author": "stDeck",
+      "minAgent": "0.2.0",
+      "sha256": "f198f09eca6280b654ed1872d0e5bb7fa2cf8b91e36678f945640e5f059d80c5",
+      "size": 36835,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/obs/obs-1.0.0.zip",
+      "signature": "MEYCIQDKT+PVZ5jMFWUA4q5vJEzgmr3dWdi3sAXSAkGVeET6qQIhAPYhYtYl5JuTFt1QcoD+0rYbR6JWb45UA5+NSYfTw5sF"
+    },
+    {
+      "id": "pc-screen",
+      "name": "PC 화면",
+      "version": "1.0.0",
+      "description": "이 PC의 화면(모니터나 맨 앞 창)을 몇 초마다 폰에 작게 보여주는 위젯. 위젯이 화면에 있을 때만 캡처하고, 누르면 크게 봐요. Windows 전용.",
+      "icon": "🖥️",
+      "author": "stDeck",
+      "minAgent": "0.2.0",
+      "sha256": "2fcd47edabd891a3d87103a4abb2d633821e075092499378637c801e9e0b7e1d",
+      "size": 8846,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/pc-screen/pc-screen-1.0.0.zip",
+      "signature": "MEQCIGi6Cvml+jNMXS/VLRClky0piZnz3hQoyA3GAVagmPi0AiA+hhzH19X7Xq0FU8lTgq7XSLCq+j77FrSiOHri6vIYNQ==",
+      "permissions": [
+        "screen-capture"
+      ],
+      "platforms": [
+        "windows"
+      ]
+    },
+    {
+      "id": "photo-frame",
+      "name": "사진 액자",
+      "version": "1.0.0",
+      "description": "이 PC의 사진 폴더(동기화된 OneDrive·Dropbox·iCloud 폴더도 돼요)나 Immich 앨범의 사진을 슬라이드쇼로 보여줘요. 페이지의 사진 배경도 이 사진을 써요. 폴더 경로와 Immich 주소·키는 이 PC에만 있어요.",
+      "icon": "🖼️",
+      "author": "stDeck",
+      "minAgent": "0.2.0",
+      "sha256": "16c849dc70387137510346010206a231cae4da1e154f526468865230e77e84ce",
+      "size": 74112,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/photo-frame/photo-frame-1.0.0.zip",
+      "signature": "MEQCIF9sMe/x7uDFdqc+J3RBpX2Rf/VDwb/caSwDqOd0oEZ0AiA/5aAW6PD965f2+tHK+awq/fL361a0bd4BC89JaQ2w0g=="
+    },
+    {
+      "id": "steam",
+      "name": "스팀",
+      "version": "1.0.0",
+      "description": "Steam 친구의 접속 상태와 플레이 중인 게임, 친구 활동, 그리고 이 PC에 설치된 게임(Steam·Epic·EA·GOG·Ubisoft·Rockstar·드라이브) 라이브러리. Web API 키는 이 PC에만 있고, 폰에서 게임을 실행하는 것은 위젯마다 따로 켜요.",
+      "icon": "🎮",
+      "author": "stDeck",
+      "minAgent": "0.2.0",
+      "sha256": "436a126343809595f6697030d1351190676902b4e9dffe2da3536b12355b0523",
+      "size": 169111,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/steam/steam-1.0.0.zip",
+      "signature": "MEUCIBD6f8pS84Phqzjyj47DZIxVP315Ngm+U+WvqWjIytKhAiEAq6xuPsRdlfmtgobt69qNU4JRr8fv2MK5KOI0gduIBts=",
+      "permissions": [
+        "launch"
+      ]
+    },
+    {
       "id": "upbit",
       "name": "업비트 시세",
       "version": "1.0.0",
@@ -13,6 +231,38 @@
       "size": 3182,
       "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/upbit/upbit-1.0.0.zip",
       "signature": "MEUCIQCiU9fK6fgEO79yoUnACh7VIR0M/PdlMvu0p8H1FUyOXAIgNK0qAFjXfrzSrHTTb2iEwYUlQwMg/LglguNSMg4WX48="
+    },
+    {
+      "id": "website-status",
+      "name": "웹사이트 상태",
+      "version": "1.0.0",
+      "description": "내 웹사이트와 집 서버가 잘 열리는지 PC가 확인해서 상태, 응답 코드, 응답 시간을 폰에 보여줘요. 자동화 규칙에 '웹사이트가 내려가면' 조건을 더해요. 주소는 이 PC에만 있고 폰으로 보내지 않아요.",
+      "icon": "🌐",
+      "author": "stDeck",
+      "minAgent": "0.2.0",
+      "sha256": "47411db636a14e6a5abdcfd66da73b5cb2ffd14c26f9a2d238a79483db9ecba2",
+      "size": 31112,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/website-status/website-status-1.0.0.zip",
+      "signature": "MEQCIAiHsl+A+IQtbri5YLYUlEiuuJaouI9maoWz6b3sLj1/AiAwBGL9jqt2SVow6Ld49fkVi5QmhtTtNl0L28Xtu2sPJg=="
+    },
+    {
+      "id": "windows-notifications",
+      "name": "Windows 알림",
+      "version": "1.0.0",
+      "description": "이 PC의 Windows 알림(메신저, 메일 …)을 폰 패널에 stDeck 알림으로 보여줘요. 앱 이름, 제목, 그리고 허용하면 본문 최대 두 줄만 보내고, 막은 앱의 알림은 보내지 않아요. Windows 전용.",
+      "icon": "🔔",
+      "author": "stDeck",
+      "minAgent": "0.2.0",
+      "sha256": "fa769990eca3b28783d13d287417f8f91dcbceedcdee6f0e3ba32d50e58db051",
+      "size": 12286,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/windows-notifications/windows-notifications-1.0.0.zip",
+      "signature": "MEUCIQDMapqvLO5EZlDAbiaoy5kNKegK6uxRsblVGe+fkfFEugIgT/8Nulp2b6c9/AAc9UfqzaqhgEP/iIUOYLSFf5VlEVc=",
+      "permissions": [
+        "notifications"
+      ],
+      "platforms": [
+        "windows"
+      ]
     },
     {
       "id": "work-tools",
@@ -28,5 +278,5 @@
       "signature": "MEUCIQDHUUJw2wfW7SFXL+nD5PXIRjEx9VNaDNPv7QqQnWGuSgIgHzuV14DW+D94r8NDUn4W4yf9thJv1ek6tap05tI6mUA="
     }
   ],
-  "updated": "2026-12-07T10:01:35Z"
+  "updated": "2026-12-07T19:33:34Z"
 }
