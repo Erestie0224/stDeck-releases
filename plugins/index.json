@@ -13,7 +13,20 @@
       "size": 3182,
       "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/upbit/upbit-1.0.0.zip",
       "signature": "MEUCIQCiU9fK6fgEO79yoUnACh7VIR0M/PdlMvu0p8H1FUyOXAIgNK0qAFjXfrzSrHTTb2iEwYUlQwMg/LglguNSMg4WX48="
+    },
+    {
+      "id": "work-tools",
+      "name": "업무 도구",
+      "version": "1.0.0",
+      "description": "Jira·Linear·Notion·GitLab 위젯. 나에게 배정된 이슈, Notion 할 일, 머지 요청과 파이프라인을 보여줘요. 주소·계정·토큰은 이 PC에만 있고 폰은 항목만 받아요.",
+      "icon": "💼",
+      "author": "stDeck",
+      "minAgent": "0.2.0",
+      "sha256": "a23eee2fe073b1d3f39fa3ed0bac5a1153ef335c2eed500f63a813f244cdf586",
+      "size": 50065,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/work-tools/work-tools-1.0.0.zip",
+      "signature": "MEUCIQDHUUJw2wfW7SFXL+nD5PXIRjEx9VNaDNPv7QqQnWGuSgIgHzuV14DW+D94r8NDUn4W4yf9thJv1ek6tap05tI6mUA="
     }
   ],
-  "updated": "2026-12-07T09:05:31Z"
+  "updated": "2026-12-07T10:01:35Z"
 }
