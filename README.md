@@ -5,7 +5,7 @@
 - 설치 페이지: https://store.erestie.com
 - 최신 버전: [Releases](https://github.com/Erestie0224/stDeck-releases/releases/latest)
 
-소스 코드는 비공개 저장소에서 관리합니다. stDeck은 Ersin KOÇ의 [PhoneBox](https://github.com/ersinkoc/phonebox)(MIT)를 기반으로 합니다.
+소스 코드는 비공개 저장소에서 관리합니다.
 
 ## 한 줄 설치
 

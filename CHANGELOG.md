@@ -70,8 +70,7 @@
 
 ## 0.1.0 — 2026-12-07
 
-stDeck의 첫 버전입니다. Ersin KOÇ의 [PhoneBox 0.10.14](https://github.com/ersinkoc/phonebox/blob/v0.10.14/CHANGELOG.md)(MIT)를
-기반으로 합니다. 그 이전의 변경 이력은 원본 저장소의 CHANGELOG에 있습니다.
+stDeck의 첫 버전입니다.
 
 ### 새 기능
 - **설정 전용 창 (Windows)**: 트레이, 시작 메뉴, 바탕화면 바로가기에서 설정이 브라우저 대신 stDeck 창으로 열립니다.
@@ -92,7 +91,7 @@ stDeck의 첫 버전입니다. Ersin KOÇ의 [PhoneBox 0.10.14](https://github.c
 - 달력은 일요일 시작, 토요일 파란색, 공휴일·대체공휴일·음력 표시입니다.
 
 ### 바뀐 점
-- PhoneBox에서 stDeck으로 이름을 바꿨습니다. Android 앱은 `com.erestie.stdeck`로 별도 설치됩니다.
+- Android 앱 패키지 이름은 `com.erestie.stdeck`입니다.
 - 중국 주식 포럼, Hacker News, Slack, 3D 프린터(Klipper·Bambu·OctoPrint), 글자 시계, 기도 시간, 펫, 이퀄라이저, 외부 믹서,
   Plex, MIDI/OSC, iOS 앱, Scoop·winget·macOS .dmg 배포를 제거했습니다.
 - 설치 파일과 업데이트는 [stDeck-releases](https://github.com/Erestie0224/stDeck-releases)에서 받습니다.

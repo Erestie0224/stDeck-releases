@@ -246,15 +246,15 @@
     {
       "id": "home-assistant",
       "name": "홈 어시스턴트",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Home Assistant의 조명·스위치·센서·잠금장치를 폰에서 보고 탭해서 켜고 끄며, Home Assistant 대시보드를 패널에 그대로 띄워요. 토큰은 이 PC에만 있어요.",
       "icon": "🏠",
       "author": "stDeck",
       "minAgent": "0.2.0",
-      "sha256": "d8093ce9bac745857a9060c3ec751e6935ff033c442bad8d4abc01737e7ba96a",
-      "size": 44161,
-      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/home-assistant/home-assistant-1.0.0.zip",
-      "signature": "MEUCIDhtNfQ4/wQBPJzpY2dxoqi6XFbnYJmJw67UrxLOFt+eAiEAuKfoENAhqgm4Hez/f8ekjvunDnvJT9QQPsCLwK2LEQE="
+      "sha256": "412496201333c26d6de3b7968034a136d64f5bc6ca04a088be397de46dcd1cd6",
+      "size": 44052,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/home-assistant/home-assistant-1.0.1.zip",
+      "signature": "MEYCIQC8VOwnHo0JGqv/gTXRIHMPtJCFtm92S21oL4ImBXZInwIhAIbKswL49HN2Bi2g6Pjow5BClK43A4pX645LMZHYPFYa"
     },
     {
       "id": "llama-swap",
@@ -658,5 +658,5 @@
       ]
     }
   ],
-  "updated": "2026-12-08T02:41:11Z"
+  "updated": "2026-12-08T04:18:46Z"
 }
