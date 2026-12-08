@@ -2,6 +2,42 @@
   "schema": 1,
   "plugins": [
     {
+      "id": "antigravity",
+      "name": "Antigravity",
+      "version": "1.0.0",
+      "description": "Antigravity 사용량(5시간·주간 한도)을 AI 사용량 위젯에, 원하면 최근 채팅을 AI 세션 위젯에 보여줘요. 사용량은 실행 중인 Antigravity 로컬 서버나 로그인된 agy CLI의 /usage에서 읽고, 켜진 페이지에 Antigravity 사용량이 있을 때만 확인해요.",
+      "icon": "🪐",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "91b4344e03bd470c1eb772d44e5375304aa8813bcc267007aa1d95190c7706da",
+      "size": 56666,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/antigravity/antigravity-1.0.0.zip",
+      "signature": "MEUCIQDGSL1/ao4KDb/FkPrFmrI1Mlkv87rTOEevhGsJD11CZAIgWH1oT8B50mHYqflHuOQWZko32moaDwBZzbB1jhT035A=",
+      "permissions": [
+        "ai-provider"
+      ]
+    },
+    {
+      "id": "app-console",
+      "name": "앱 콘솔",
+      "version": "1.0.0",
+      "description": "PC에서 맨 앞에 있는 앱에 맞춰 바뀌는 키와 다이얼. 포토샵에는 브러시, 영상 편집기에는 자르기처럼 앱마다 키를 정해요. 키는 이 PC에만 있고 그 앱에만 보내요. Windows 전용.",
+      "icon": "🎛️",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "cbf8f2ceaccf09989a0515b7a2b41445b3958a411c610ebfbbc37e99d84bf984",
+      "size": 26008,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/app-console/app-console-1.0.0.zip",
+      "signature": "MEYCIQDMwAGWB7KuiNI4j/CrMxIhKs5/HZcoLG/rX/oGORd/mQIhAOaKt8d4or29w1zB28johK4CzE93CsKjTiTpUbeN97LX",
+      "permissions": [
+        "input",
+        "processes"
+      ],
+      "platforms": [
+        "windows"
+      ]
+    },
+    {
       "id": "camera",
       "name": "카메라",
       "version": "1.0.0",
@@ -13,6 +49,25 @@
       "size": 50260,
       "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/camera/camera-1.0.0.zip",
       "signature": "MEUCIG5R+3H4VyMxXTHuAUYr5pZfnbPmPjDE+CK7fw8ag188AiEArPx/e1zLoFFHizjwuw/hbXonOUnHmmodgrBkI2XHVF0="
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "version": "1.0.0",
+      "description": "Claude Code를 stDeck에 연결해요: 사용량 한도(5시간·주간)와 실행 중인 세션을 AI 위젯에 보여주고, 훅을 설치하면 Claude Code의 권한 요청과 질문을 폰에서 허용·거부하거나 답하고, 턴이 끝나면 폰에서 답장할 수 있어요. API 가격으로 환산한 Claude 비용 위젯도 있어요. 대화 내용은 켰을 때만 내 폰에 보내요.",
+      "icon": "✳️",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "65c0d28679709a836affbeab4afe2f2e1fb333a78d28c5b080780ffec354ca8a",
+      "size": 99305,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/claude/claude-1.0.0.zip",
+      "signature": "MEYCIQDVz40rhOBQi4Fq0LDc5HCb5r7LRzK1CHUY3a9RjLxWtAIhAIQ+kaoXbe42whdem37+3TrBvVqh9XDPG8OqsqOEsYSx",
+      "permissions": [
+        "ai-provider",
+        "ai-approvals",
+        "ai-hooks",
+        "ai-transcripts"
+      ]
     },
     {
       "id": "clipboard-history",
@@ -36,6 +91,77 @@
       ]
     },
     {
+      "id": "codex",
+      "name": "Codex",
+      "version": "1.0.0",
+      "description": "OpenAI Codex를 stDeck에 연결해요: Codex 사용량(세션 로그, 선택하면 로그인한 Codex CLI의 실시간 값)을 AI 사용량 위젯에, 최근 Codex 세션을 AI 세션 위젯에 보여주고, Codex 훅을 설치하면 Codex가 묻는 권한 요청을 폰에서 허용·거부할 수 있어요. 프롬프트와 도구 인자는 이 PC 밖으로 보내지 않아요.",
+      "icon": "🧠",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "1e98078e8d7495a6b93df0505c2d36dc7393bb8369fa15b845ce6e7930156050",
+      "size": 117283,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/codex/codex-1.0.0.zip",
+      "signature": "MEQCIArd60tiHX9YUXqNclP9n8jMCQRRCFeYW1JfAnyDo/CbAiANodk1MZ9AZQBVZr8jbL6SsnFd97MhArfh6/QcxwA4Kw==",
+      "permissions": [
+        "ai-provider",
+        "ai-approvals",
+        "ai-hooks"
+      ]
+    },
+    {
+      "id": "codexbar",
+      "name": "CodexBar",
+      "version": "1.0.0",
+      "description": "이 PC에 설치된 CodexBar CLI(PATH의 codexbar)로 여러 AI 서비스(Claude, Codex, Cursor, Gemini, Copilot 등)의 사용량 한도를 AI 사용량 위젯에 보여주고, 비용 요약을 켜면 최근 30일 비용도 보여줘요. 사용량은 3분마다, 비용은 화면에 있을 때만 20분마다 읽어요.",
+      "icon": "🧭",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "c2da295883bb6f5d74c776ffba28d0a27ba31bee888b978aa0d4616f499e2da9",
+      "size": 51350,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/codexbar/codexbar-1.0.0.zip",
+      "signature": "MEUCIQDC0h5xzviQfi/z8lNi+7eJHt+cG0WHEHfk1e6/qB4bHgIgAaxhLcLqqEkt87HXJHG9My4OkWfvpawDMhQy6rCLAUI=",
+      "permissions": [
+        "ai-provider"
+      ]
+    },
+    {
+      "id": "copilot",
+      "name": "GitHub Copilot CLI",
+      "version": "1.0.0",
+      "description": "GitHub Copilot CLI의 권한 요청(명령 실행, 파일 편집·생성, 웹 페이지 가져오기…)을 폰의 승인 카드로 받아 허용·거부해요. Copilot CLI의 permissionRequest 훅에 stDeck의 copilot-cli-bridge.py를 연결해야 해요(docs/COPILOT-CLI.md). WSL2(NAT)의 Copilot CLI는 Wi-Fi 웹훅 키로 요청을 보낼 수 있지만, 결정은 폰에서만 해요.",
+      "icon": "🤝",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "2f72516f4c563c0c4eb522a6029c5a036bcf44a45ee240f33708ce48a1df2b69",
+      "size": 15668,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/copilot/copilot-1.0.0.zip",
+      "signature": "MEYCIQDE5Lnm9zeuiOeCX38gZ+EaXib9Q2SvbeghMCeHpt9VwAIhANv1ii92dK0mIdWlbGC83tKGjF4NsHQ5xSE8PYhODqE5",
+      "permissions": [
+        "ai-provider",
+        "ai-approvals",
+        "ai-hooks",
+        "webhook"
+      ]
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "version": "1.0.0",
+      "description": "Cursor 에이전트를 stDeck에 연결해요: 최근 에이전트 채팅을 AI 세션 위젯에 보여주고(선택, WSL 포함), Cursor 훅을 설치하면 에이전트가 실행하려는 셸 명령과 MCP 도구 호출을 폰에서 허용·거부할 수 있어요. 채팅 내용은 읽지 않고 이 PC 밖으로 보내지 않아요.",
+      "icon": "🖱️",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "46eb17c202bd30723cdb5c3ddaa9b3e5a22b1e0fc8090028761fd9298589e073",
+      "size": 33447,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/cursor/cursor-1.0.0.zip",
+      "signature": "MEYCIQDzy0hHvGKh6fCeZ8Q7vn+Sw2CThk0/TxPCaZXhXpEPzwIhAOsNVDDfJG27t2p4INOZlq6EM28xyw8ckvgoNTIkmMX7",
+      "permissions": [
+        "ai-provider",
+        "ai-approvals",
+        "ai-hooks"
+      ]
+    },
+    {
       "id": "dev-tools",
       "name": "개발 도구",
       "version": "1.0.0",
@@ -50,6 +176,23 @@
       "permissions": [
         "commands",
         "control-deck"
+      ]
+    },
+    {
+      "id": "dictation",
+      "name": "받아쓰기",
+      "version": "1.0.0",
+      "description": "마이크를 누르고 말하면 폰의 음성 인식기가 글로 바꾸고, PC가 맨 앞에 있는 앱에 입력해요. 입력란과 키 줄(Esc, Tab, 화살표, Enter)도 쓸 수 있어요. 받아쓴 글은 어디에도 저장하지 않아요.",
+      "icon": "🎤",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "dfa6214464250146aeb6c0a1252b3319364d57aa6e9c688be633c1871e8375bc",
+      "size": 14651,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/dictation/dictation-1.0.0.zip",
+      "signature": "MEUCIFrpQRCbQeTNQ/sBlR9Lim30BQakJrfE33o9ZK4tapvUAiEAiKiOOxVZdFk1KZmh3QsLitpSOyFCHugMCwyZe3PxDBY=",
+      "permissions": [
+        "input",
+        "processes"
       ]
     },
     {
@@ -85,6 +228,22 @@
       ]
     },
     {
+      "id": "grok",
+      "name": "Grok",
+      "version": "1.0.0",
+      "description": "Grok CLI의 사용량(크레딧 창)과 최근 세션을 AI 사용량·AI 세션 위젯에 보여줘요. 이 PC의 Grok CLI 로그인(grok login)을 갱신하지 않고 읽기만 하고, 켜진 페이지에 Grok 사용량이 있을 때만 Grok에 요청해요. 세션은 폴더, 상태, 모델, 토큰 수만 보내고 대화 내용은 보내지 않아요.",
+      "icon": "𝕏",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "f24e4127824ae303b5b7696f94e653d551fdbe1b00adc5d7bfa01eeb31b38d2a",
+      "size": 34709,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/grok/grok-1.0.0.zip",
+      "signature": "MEQCIEgx8FXp088lKKjp4cAvInpAAjEVAwPkEAVZCH51+1BxAiAJxeYTPvlRPrhR9Z/d0vFvw2haI8s7oLY3H74PHbDEEg==",
+      "permissions": [
+        "ai-provider"
+      ]
+    },
+    {
       "id": "home-assistant",
       "name": "홈 어시스턴트",
       "version": "1.0.0",
@@ -96,6 +255,22 @@
       "size": 44161,
       "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/home-assistant/home-assistant-1.0.0.zip",
       "signature": "MEUCIDhtNfQ4/wQBPJzpY2dxoqi6XFbnYJmJw67UrxLOFt+eAiEAuKfoENAhqgm4Hez/f8ekjvunDnvJT9QQPsCLwK2LEQE="
+    },
+    {
+      "id": "llama-swap",
+      "name": "llama-swap",
+      "version": "1.0.0",
+      "description": "로컬 LLM 라우터 llama-swap의 상태를 폰에 보여줘요: 로드된 모델, 진행 중인 요청과 경과 시간, 오늘의 요청·토큰 수, 생성 속도. 폰에는 카운터, 모델 이름, 라우터 버전, 마지막 요청 시간, 진행 중 요청의 id와 경과 시간만 보내요. 프롬프트·요청·응답과 서버 주소는 보내지 않아요.",
+      "icon": "🦙",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "b35e44361011c2e8c909d6c8c4fe5305487227f067b0a607046efff9ad53126d",
+      "size": 31990,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/llama-swap/llama-swap-1.0.0.zip",
+      "signature": "MEUCICT4dQdPc7wQoRW/20OVY1flV8eSusk6ND0XW+WMG4TLAiEAwB7zcBsN61IZvfZ8JvInnk64bulkt/lOlYveTSpPjq4=",
+      "permissions": [
+        "ai-provider"
+      ]
     },
     {
       "id": "lyrics",
@@ -125,6 +300,41 @@
       "size": 46815,
       "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/markets/markets-1.0.0.zip",
       "signature": "MEQCIEBsat2USh7N9BGFMvvuzsDv9Zu0mU2hEAWU61ZGkMb8AiAFQdnUjlpvyv6MYMJz2d/tx8zTtL0grrEvk3uRNCr8TA=="
+    },
+    {
+      "id": "meeting",
+      "name": "회의 덱",
+      "version": "1.0.0",
+      "description": "회의할 때 쓰는 컨트롤(마이크·카메라·화면 공유 단축키), 컨트롤 덱 프로필 적용, 마이크·카메라 사용 상태, 회의 타이머를 폰에서 다뤄요. 단축키 내용은 이 PC에만 있고 폰에는 이름만 가요.",
+      "icon": "🎙️",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "02ca3c116b0e5f0b1087ce7f2be889a861302e3640176e25a8f5960f4478f65f",
+      "size": 20418,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/meeting/meeting-1.0.0.zip",
+      "signature": "MEUCIEjhj3xooYkmdJD5QsFbD6Jybo6vCW2RRgEyHJV9VKekAiEAgcJL4J1Ai426wSNZHI1j6u1hQtzyH1rvYJRI5amoud4=",
+      "permissions": [
+        "launch",
+        "control-deck",
+        "privacy"
+      ]
+    },
+    {
+      "id": "mistral-vibe",
+      "name": "Mistral Vibe",
+      "version": "1.0.0",
+      "description": "Mistral Vibe의 월간 사용량을 AI 사용량 위젯에, 최근 Vibe 세션을 AI 세션 위젯에 보여주고, Vibe의 권한 요청을 폰에서 답해요. API 키는 Vibe처럼 MISTRAL_API_KEY, ~/.vibe/.env, 시스템 키체인에서 읽기만 하고 저장하거나 보내지 않아요. 프롬프트·답변·도구 인수는 읽지 않아요.",
+      "icon": "🌀",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "e39c360f4bae1aedf86dc0bb8b65f79f22921ac4c734b4da33a5abb0b467dde8",
+      "size": 43612,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/mistral-vibe/mistral-vibe-1.0.0.zip",
+      "signature": "MEUCIQCxM0gWijAxGWS8Q8/1MaKJjq6xvhYfrlh2wjTkb257LQIgfhND01hALRMeuvCrn0LY71ACY13GQ9wWPqJcCsfLSnY=",
+      "permissions": [
+        "ai-provider",
+        "ai-approvals"
+      ]
     },
     {
       "id": "mqtt",
@@ -172,6 +382,55 @@
       "signature": "MEYCIQDKT+PVZ5jMFWUA4q5vJEzgmr3dWdi3sAXSAkGVeET6qQIhAPYhYtYl5JuTFt1QcoD+0rYbR6JWb45UA5+NSYfTw5sF"
     },
     {
+      "id": "ollama",
+      "name": "Ollama",
+      "version": "1.0.0",
+      "description": "Ollama Cloud 사용량(포함 크레딧, 세션·주간 한도, 구매 잔액)을 AI 사용량 위젯에 보여줘요. Ollama API 키가 필요하고, 켜진 페이지에 Ollama 사용량이 있을 때만 ollama.com에 요청해요. 키는 이 PC에만 있고 폰이나 로그로 보내지 않아요.",
+      "icon": "🦙",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "b22860dcce81c3b8e579bfe8214a25151022a98af13745da7338531767cf7e07",
+      "size": 19483,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/ollama/ollama-1.0.0.zip",
+      "signature": "MEUCIHFlkdbc1W/Dq07h2rMRPmYKYR/1H2U8cGlCBgNUnOprAiEAsGtHN1oMks2te9uO7DhpjTBnFjUh/UK/jcswXXkRW54=",
+      "permissions": [
+        "ai-provider"
+      ]
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "version": "1.0.0",
+      "description": "OpenCode의 권한 요청과 에이전트 질문을 폰에서 답하고, 최근 OpenCode 세션을 AI 세션 위젯에 보여줘요. 이 PC(와 켜 둔 WSL)에서 실행 중인 OpenCode 백그라운드 서비스의 로컬 주소로만 이야기해요. 프롬프트·답변·도구 인수는 가져오지 않아요.",
+      "icon": "⌨️",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "3d49e1ef62379975efb90dce3972142df2464228034d1c1c35d32b81b78b2c72",
+      "size": 35682,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/opencode/opencode-1.0.0.zip",
+      "signature": "MEUCIHmALOoDniNTAEt4haYxe15ILQRNhmxDRIFgPUEjauJ5AiEAhk7bbGozhZtI+oQm5Xv4750XvheDuG5mieee2eNX7Gg=",
+      "permissions": [
+        "ai-provider",
+        "ai-approvals"
+      ]
+    },
+    {
+      "id": "pc-listen",
+      "name": "PC 소리 듣기",
+      "version": "1.0.0",
+      "description": "PC에서 나는 소리를 폰으로 들어요. 위젯의 [듣기]를 누른 동안에만, 그 위젯이 켜진 페이지에 있을 때만 PC가 소리를 보내요(녹음은 하지 않아요). 한 번에 폰 두 대까지. Windows와 Linux(PipeWire).",
+      "icon": "🎧",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "7a92904c73c55fe071dd4541c038b24594fcd2aef3f0341997e835b1d539fc86",
+      "size": 17997,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/pc-listen/pc-listen-1.0.0.zip",
+      "signature": "MEQCIC/MHq+g8JxPkSNalHoKmnumIC+GFZUrkUeFLPvibTUdAiA+LOP54MIJLS74a4jyGua+OrSFseQrpdag6dSuFFJgng==",
+      "permissions": [
+        "audio-capture"
+      ]
+    },
+    {
       "id": "pc-screen",
       "name": "PC 화면",
       "version": "1.0.0",
@@ -191,6 +450,26 @@
       ]
     },
     {
+      "id": "phone-mic",
+      "name": "폰 마이크",
+      "version": "1.0.0",
+      "description": "USB로 연결한 안드로이드 폰(11 이상)의 마이크를 PC 마이크로 써요. 폰 소리를 VB-CABLE 같은 가상 케이블로 보내면 앱에서 CABLE Output을 마이크로 고르면 돼요. 패널 위젯으로 음소거해요. Windows 전용.",
+      "icon": "🎙️",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "2dfd244cacf01169e9b3d46641fcd4cb6a8afdfd73ece655a3de9664ad241a44",
+      "size": 30172,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/phone-mic/phone-mic-1.0.0.zip",
+      "signature": "MEUCIBPwaYz6FLOeQZm+PUtoyu04dE2xcp3lfTtRJ4/6InLyAiEAr1JG5N+ouXFXBBhrh2jEmlwPw4trQxiMBF1CIt0++nY=",
+      "permissions": [
+        "phone-microphone",
+        "audio-playback"
+      ],
+      "platforms": [
+        "windows"
+      ]
+    },
+    {
       "id": "photo-frame",
       "name": "사진 액자",
       "version": "1.0.0",
@@ -202,6 +481,73 @@
       "size": 74112,
       "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/photo-frame/photo-frame-1.0.0.zip",
       "signature": "MEQCIF9sMe/x7uDFdqc+J3RBpX2Rf/VDwb/caSwDqOd0oEZ0AiA/5aAW6PD965f2+tHK+awq/fL361a0bd4BC89JaQ2w0g=="
+    },
+    {
+      "id": "pi",
+      "name": "Pi · Gentle Shell",
+      "version": "1.0.0",
+      "description": "Pi 코딩 에이전트와 Gentle Shell을 stDeck에 연결해요: 최근 세션을 AI 세션 위젯에 보여주고(선택), 훅(작은 Pi 확장 파일)을 설치하면 bash·write·edit 도구 호출을 폰에서 거부할 수 있어요. 세션의 메타데이터와 토큰 수만 읽고, 프롬프트·답변·도구 인자는 보여주거나 보내지 않아요.",
+      "icon": "π",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "4e8c804f03300523f3972f51a769220a7aad3ffe8b62b885ec46f00b42ec56ea",
+      "size": 30125,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/pi/pi-1.0.0.zip",
+      "signature": "MEUCICArO6ySphfihfKInIk9/EDl/NLEUAIhV2oQvKQ5UcZxAiEAxPuQOAr/OonwuzwLL9aotzT6qgXi9sGCOiPzkeIT0lo=",
+      "permissions": [
+        "ai-provider",
+        "ai-approvals",
+        "ai-hooks"
+      ]
+    },
+    {
+      "id": "radio",
+      "name": "인터넷 라디오",
+      "version": "1.0.0",
+      "description": "인터넷 라디오 방송을 PC 스피커로 틀어요. 폰에서 방송국 카드를 누르면 켜지고 다시 누르면 꺼져요. 인기 한국 라디오가 기본으로 들어 있고, radio-browser.info에서 나라별 방송국을 가져올 수 있어요.",
+      "icon": "📻",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "b3d425042c915b7b344c5e85331e88b4b85cecb143ed9be2ebcd800889cd28e3",
+      "size": 59622,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/radio/radio-1.0.0.zip",
+      "signature": "MEUCIE67lUAkuu7FMteb+UcN9uwszyBEgzsPAq//BGHipKqHAiEAopkrwQOnWgm6L+EJsAkTKynWsOd2cSX89HA4yOG9mXU=",
+      "permissions": [
+        "audio-playback"
+      ]
+    },
+    {
+      "id": "spectrum",
+      "name": "스펙트럼 막대",
+      "version": "1.0.0",
+      "description": "PC에서 나는 소리를 실시간 스펙트럼 막대로 보여줘요. 위젯이 화면에 있는 동안에만 PC가 소리를 읽고, 폰에는 대역 레벨(프레임당 숫자 48개)만 보내요. 소리 자체는 보내거나 녹음하지 않아요. Windows와 Linux(PipeWire).",
+      "icon": "📊",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "67463718df62eb818552ad764557ad1a9fd0e0c4b08be157ba3ea8e5f938aa31",
+      "size": 20132,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/spectrum/spectrum-1.0.0.zip",
+      "signature": "MEUCIGPGApUeVu0Vkof81BNchu2zT0uAAFOC0fI09gWOI5SAAiEAj71AEsOlW97TKoSKbEPqqPJ4d+MD/5HS93Y5xpRkjLk=",
+      "permissions": [
+        "audio-capture"
+      ]
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "version": "1.0.0",
+      "description": "Spotify 계정을 연결해 지금 재생 중인 곡과 대기열, 내 플레이리스트·좋아요 표시한 곡을 폰에서 보고 재생해요. 미리 넣어 둔 플레이리스트를 버튼 하나로 틀 수도 있어요. 로그인 정보는 이 PC에만 있어요.",
+      "icon": "🎧",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "c1619fe2f601f94280427c30473c74a65b8b184c1146e1b87f5f014a56573b80",
+      "size": 49968,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/spotify/spotify-1.0.0.zip",
+      "signature": "MEUCIQCUYPF5mnAh8g1i08C0gVSRakeQkry6s4lt3MeH3buzvAIgb4Jzy7zr+9eByHIWhjk/3DdVLBv14tKtvRbWPBd2wd8=",
+      "permissions": [
+        "oauth",
+        "launch"
+      ]
     },
     {
       "id": "steam",
@@ -217,6 +563,22 @@
       "signature": "MEUCIBD6f8pS84Phqzjyj47DZIxVP315Ngm+U+WvqWjIytKhAiEAq6xuPsRdlfmtgobt69qNU4JRr8fv2MK5KOI0gduIBts=",
       "permissions": [
         "launch"
+      ]
+    },
+    {
+      "id": "trackpad",
+      "name": "트랙패드",
+      "version": "1.0.0",
+      "description": "폰을 PC의 트랙패드로 써요. 끌어서 포인터 이동, 탭해서 클릭, 길게 눌러 드래그, 가장자리 막대나 두 손가락으로 스크롤, 두 손가락 탭으로 오른쪽 클릭. Mac에서는 세·네 손가락 쓸기와 벌리기·오므리기도 돼요.",
+      "icon": "🖱️",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "69a6c100a3c1e37badf784ae95f46858293677db57b187cea7d0b5be0f3aabbd",
+      "size": 17734,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/trackpad/trackpad-1.0.0.zip",
+      "signature": "MEYCIQC8K5isQRtDgybQz2rbLQf2lPGeVLSZ9Pj2XfApQijuAgIhAKQzXQFN5RoeVZ4EdtAzAkHadDemqkeUll1LhEyg+DW1",
+      "permissions": [
+        "input"
       ]
     },
     {
@@ -276,7 +638,25 @@
       "size": 50065,
       "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/work-tools/work-tools-1.0.0.zip",
       "signature": "MEUCIQDHUUJw2wfW7SFXL+nD5PXIRjEx9VNaDNPv7QqQnWGuSgIgHzuV14DW+D94r8NDUn4W4yf9thJv1ek6tap05tI6mUA="
+    },
+    {
+      "id": "workbuddy",
+      "name": "WorkBuddy",
+      "version": "1.0.0",
+      "description": "WorkBuddy를 stDeck에 연결해요: 훅을 설치하면 WorkBuddy의 권한 요청과 질문 양식을 폰에서 허용·거부하거나 답하고, 파일을 읽기만 하는 요청은 '항상 허용'으로 기억할 수 있어요. 켜면 진행 중인 채팅을 AI 세션 위젯에 보여주고 작업 진행률, 지난 턴의 변경 사항, 토큰·크레딧 합계도 보여줘요. 채팅 내용은 읽지 않고, 이름과 경로는 켠 것만 내 폰에 보내요.",
+      "icon": "🧑‍💻",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "c481ad990ca04e57d6942312820a5e5b97885fe1156e4821c4bca9309b9f5b4a",
+      "size": 74414,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/workbuddy/workbuddy-1.0.0.zip",
+      "signature": "MEYCIQDs6SB1SFula8ugw27lTKdkIY+u1jeKjzzTMOmjHW4nzAIhAOjRy5lKwfSQJtWF4gXjxSIxTwVZWFEkmupaU1OGRKv3",
+      "permissions": [
+        "ai-provider",
+        "ai-approvals",
+        "ai-hooks"
+      ]
     }
   ],
-  "updated": "2026-12-07T19:33:34Z"
+  "updated": "2026-12-08T01:43:26Z"
 }
