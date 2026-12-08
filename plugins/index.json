@@ -164,15 +164,15 @@
     {
       "id": "dev-tools",
       "name": "개발 도구",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Docker·Podman 컨테이너, PC에서 명령을 돌려 보여주는 위젯, 빌드·테스트 작업, 개발 서버, Windows 서비스, GitHub 워크플로, 스크립트 패드를 폰에서 다뤄요.",
       "icon": "🛠️",
       "author": "stDeck",
       "minAgent": "0.2.0",
-      "sha256": "dee26f8b3412b78f4c4834ce5919a5c7fc0ed4d6c3494490ef7e450398ba8b64",
-      "size": 55116,
-      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/dev-tools/dev-tools-1.0.0.zip",
-      "signature": "MEQCIHH03Hbg+FGBg/dBVXsk5PRpQnD9KIjFgC0atskow67oAiAJEa7EMM/6STSkUkbCL2wX6ovn6iepI5FeK6FTEnk3rw==",
+      "sha256": "2bfbf91f27092f6e7ac4e227f5c037049fe5d5543ba88ff44ffa5f58c83b1d84",
+      "size": 57403,
+      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/dev-tools/dev-tools-1.0.1.zip",
+      "signature": "MEUCIAGJFaD6SCmNtZ8xtCKhZsVc+ATRFTreR+AU7voCsZFCAiEAsOgijTC8u5crcztLvyKf1GNeSMpd4PtxxJwXF4wxgoA=",
       "permissions": [
         "commands",
         "control-deck"
@@ -658,5 +658,5 @@
       ]
     }
   ],
-  "updated": "2026-12-08T01:43:26Z"
+  "updated": "2026-12-08T02:41:11Z"
 }
