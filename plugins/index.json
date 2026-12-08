@@ -15,6 +15,13 @@
       "signature": "MEUCIQDGSL1/ao4KDb/FkPrFmrI1Mlkv87rTOEevhGsJD11CZAIgWH1oT8B50mHYqflHuOQWZko32moaDwBZzbB1jhT035A=",
       "permissions": [
         "ai-provider"
+      ],
+      "category": "ai",
+      "tags": [
+        "gemini",
+        "google",
+        "quota",
+        "usage"
       ]
     },
     {
@@ -35,6 +42,12 @@
       ],
       "platforms": [
         "windows"
+      ],
+      "category": "system",
+      "tags": [
+        "keys",
+        "shortcuts",
+        "apps"
       ]
     },
     {
@@ -48,25 +61,39 @@
       "sha256": "13c47ebc1e6f5f4f4266b18f6b81e1226f8b1e34c6e618a28efb5f63bab69b10",
       "size": 50260,
       "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/camera/camera-1.0.0.zip",
-      "signature": "MEUCIG5R+3H4VyMxXTHuAUYr5pZfnbPmPjDE+CK7fw8ag188AiEArPx/e1zLoFFHizjwuw/hbXonOUnHmmodgrBkI2XHVF0="
+      "signature": "MEUCIG5R+3H4VyMxXTHuAUYr5pZfnbPmPjDE+CK7fw8ag188AiEArPx/e1zLoFFHizjwuw/hbXonOUnHmmodgrBkI2XHVF0=",
+      "category": "productivity",
+      "tags": [
+        "rtsp",
+        "cctv",
+        "video"
+      ]
     },
     {
       "id": "claude",
       "name": "Claude",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Claude Code를 stDeck에 연결해요: 사용량 한도(5시간·주간)와 실행 중인 세션을 AI 위젯에 보여주고, 훅을 설치하면 Claude Code의 권한 요청과 질문을 폰에서 허용·거부하거나 답하고, 턴이 끝나면 폰에서 답장할 수 있어요. API 가격으로 환산한 Claude 비용 위젯도 있어요. 대화 내용은 켰을 때만 내 폰에 보내요.",
       "icon": "✳️",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "65c0d28679709a836affbeab4afe2f2e1fb333a78d28c5b080780ffec354ca8a",
-      "size": 99305,
-      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/claude/claude-1.0.0.zip",
-      "signature": "MEYCIQDVz40rhOBQi4Fq0LDc5HCb5r7LRzK1CHUY3a9RjLxWtAIhAIQ+kaoXbe42whdem37+3TrBvVqh9XDPG8OqsqOEsYSx",
+      "sha256": "172558f70d8b561b7e2db0208f388313e65c0226f6fadfc94ea33a64cec956bb",
+      "size": 100142,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/claude-1.0.1.zip",
+      "signature": "MEQCIFkkzkfMsrnLDDqkkvLNLtK4akzgPZvsPJJKtziNn7ZWAiBDWtGVNIOhKIG1+IClzAmL1vNTOcnOQSyMoKus003b5Q==",
       "permissions": [
         "ai-provider",
         "ai-approvals",
         "ai-hooks",
         "ai-transcripts"
+      ],
+      "category": "ai",
+      "tags": [
+        "anthropic",
+        "claude code",
+        "quota",
+        "usage",
+        "cost"
       ]
     },
     {
@@ -88,24 +115,37 @@
       ],
       "platforms": [
         "windows"
+      ],
+      "category": "system",
+      "tags": [
+        "clipboard",
+        "copy",
+        "paste"
       ]
     },
     {
       "id": "codex",
       "name": "Codex",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "OpenAI Codex를 stDeck에 연결해요: Codex 사용량(세션 로그, 선택하면 로그인한 Codex CLI의 실시간 값)을 AI 사용량 위젯에, 최근 Codex 세션을 AI 세션 위젯에 보여주고, Codex 훅을 설치하면 Codex가 묻는 권한 요청을 폰에서 허용·거부할 수 있어요. 프롬프트와 도구 인자는 이 PC 밖으로 보내지 않아요.",
       "icon": "🧠",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "1e98078e8d7495a6b93df0505c2d36dc7393bb8369fa15b845ce6e7930156050",
-      "size": 117283,
-      "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/codex/codex-1.0.0.zip",
-      "signature": "MEQCIArd60tiHX9YUXqNclP9n8jMCQRRCFeYW1JfAnyDo/CbAiANodk1MZ9AZQBVZr8jbL6SsnFd97MhArfh6/QcxwA4Kw==",
+      "sha256": "773521296faa354de9b6c57b1afbbec6909e4cd76db3c00ead96ac8ab9cc07c9",
+      "size": 118116,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/codex-1.0.1.zip",
+      "signature": "MEUCIQC5SuVesrF9Y8WsZ4ZEZ2sI5GfuogfkuXKtRWUWjRB1+wIgMdO2HgQZFkq1CkZq67RWuZHR3xID0e6CxgKmNZlxbkg=",
       "permissions": [
         "ai-provider",
         "ai-approvals",
         "ai-hooks"
+      ],
+      "category": "ai",
+      "tags": [
+        "openai",
+        "gpt",
+        "quota",
+        "usage"
       ]
     },
     {
@@ -122,6 +162,12 @@
       "signature": "MEUCIQDC0h5xzviQfi/z8lNi+7eJHt+cG0WHEHfk1e6/qB4bHgIgAaxhLcLqqEkt87HXJHG9My4OkWfvpawDMhQy6rCLAUI=",
       "permissions": [
         "ai-provider"
+      ],
+      "category": "ai",
+      "tags": [
+        "quota",
+        "usage",
+        "cost"
       ]
     },
     {
@@ -141,6 +187,11 @@
         "ai-approvals",
         "ai-hooks",
         "webhook"
+      ],
+      "category": "ai",
+      "tags": [
+        "github",
+        "approval"
       ]
     },
     {
@@ -159,6 +210,11 @@
         "ai-provider",
         "ai-approvals",
         "ai-hooks"
+      ],
+      "category": "ai",
+      "tags": [
+        "agent",
+        "sessions"
       ]
     },
     {
@@ -176,6 +232,13 @@
       "permissions": [
         "commands",
         "control-deck"
+      ],
+      "category": "dev",
+      "tags": [
+        "docker",
+        "podman",
+        "ports",
+        "build"
       ]
     },
     {
@@ -193,6 +256,12 @@
       "permissions": [
         "input",
         "processes"
+      ],
+      "category": "system",
+      "tags": [
+        "speech",
+        "voice",
+        "typing"
       ]
     },
     {
@@ -209,6 +278,11 @@
       "signature": "MEUCIQC7mmPwYdptFyeYS6ZPX5qVk0JWYXKcSd5rXf3KfGSnxAIgQLqL5Ku933wZlOrDksVQaA/BwohFWnGnnLHrQ+kLybs=",
       "permissions": [
         "control-deck"
+      ],
+      "category": "social",
+      "tags": [
+        "voice",
+        "chat"
       ]
     },
     {
@@ -225,6 +299,12 @@
       "signature": "MEUCIQDfjzr4XlFqUiKqKNALsniPtQUulnIPqWyKJXHzDlhqKgIgOw7knUFqZ7hYusnFyiY0fVKGs5qx+u6HbiQMF9JHQk8=",
       "permissions": [
         "commands"
+      ],
+      "category": "dev",
+      "tags": [
+        "pull request",
+        "ci",
+        "issues"
       ]
     },
     {
@@ -241,6 +321,11 @@
       "signature": "MEQCIEgx8FXp088lKKjp4cAvInpAAjEVAwPkEAVZCH51+1BxAiAJxeYTPvlRPrhR9Z/d0vFvw2haI8s7oLY3H74PHbDEEg==",
       "permissions": [
         "ai-provider"
+      ],
+      "category": "ai",
+      "tags": [
+        "xai",
+        "quota"
       ]
     },
     {
@@ -254,7 +339,13 @@
       "sha256": "412496201333c26d6de3b7968034a136d64f5bc6ca04a088be397de46dcd1cd6",
       "size": 44052,
       "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/home-assistant/home-assistant-1.0.1.zip",
-      "signature": "MEYCIQC8VOwnHo0JGqv/gTXRIHMPtJCFtm92S21oL4ImBXZInwIhAIbKswL49HN2Bi2g6Pjow5BClK43A4pX645LMZHYPFYa"
+      "signature": "MEYCIQC8VOwnHo0JGqv/gTXRIHMPtJCFtm92S21oL4ImBXZInwIhAIbKswL49HN2Bi2g6Pjow5BClK43A4pX645LMZHYPFYa",
+      "category": "productivity",
+      "tags": [
+        "smart home",
+        "lights",
+        "switches"
+      ]
     },
     {
       "id": "llama-swap",
@@ -270,6 +361,33 @@
       "signature": "MEUCICT4dQdPc7wQoRW/20OVY1flV8eSusk6ND0XW+WMG4TLAiEAwB7zcBsN61IZvfZ8JvInnk64bulkt/lOlYveTSpPjq4=",
       "permissions": [
         "ai-provider"
+      ],
+      "category": "ai",
+      "tags": [
+        "llm",
+        "local",
+        "model"
+      ]
+    },
+    {
+      "id": "logitech",
+      "name": "로지텍 기기",
+      "version": "1.0.0",
+      "description": "로지텍 G HUB가 아는 마우스, 키보드, 헤드셋의 배터리 잔량, 충전 상태, 남은 사용 시간을 폰에 보여줘요. 배터리가 정해 둔 값보다 줄면 알림을 보내고, 자동화 규칙에 '로지텍 배터리 부족' 조건을 더해요. 이 PC에 G HUB가 켜져 있어야 해요.",
+      "icon": "🖱️",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "0eaf45de049629195bb197aa261fc8b086b265a0a389c393df56c0d6c78893cb",
+      "size": 16908,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/logitech-1.0.0.zip",
+      "signature": "MEYCIQCt4bCzXcd7+RLR7soPblrdJWwll8jztBzyJ8+JlmKpTgIhAOdDBnW4obb6LBMozbJXS2SuYXzkZi1UYtjNR6RfixnT",
+      "category": "system",
+      "tags": [
+        "logitech",
+        "g hub",
+        "battery",
+        "mouse",
+        "headset"
       ]
     },
     {
@@ -286,6 +404,11 @@
       "signature": "MEUCIQCTHTnYo5q3Xhl774YO/bDitNVWHqINMQkMnx534uzyNgIgSHzB4utZFJQv3XYn6c+GDqKpzWNCPBgrImjKJFmZo4w=",
       "permissions": [
         "media-control"
+      ],
+      "category": "media",
+      "tags": [
+        "music",
+        "lrc"
       ]
     },
     {
@@ -299,7 +422,13 @@
       "sha256": "d6e82cb263c69200d2bca54d3f3054afd6ee24810d720c3b0ecdf7778b879f00",
       "size": 46815,
       "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/markets/markets-1.0.0.zip",
-      "signature": "MEQCIEBsat2USh7N9BGFMvvuzsDv9Zu0mU2hEAWU61ZGkMb8AiAFQdnUjlpvyv6MYMJz2d/tx8zTtL0grrEvk3uRNCr8TA=="
+      "signature": "MEQCIEBsat2USh7N9BGFMvvuzsDv9Zu0mU2hEAWU61ZGkMb8AiAFQdnUjlpvyv6MYMJz2d/tx8zTtL0grrEvk3uRNCr8TA==",
+      "category": "productivity",
+      "tags": [
+        "stocks",
+        "exchange rate",
+        "crypto"
+      ]
     },
     {
       "id": "meeting",
@@ -317,6 +446,13 @@
         "launch",
         "control-deck",
         "privacy"
+      ],
+      "category": "productivity",
+      "tags": [
+        "zoom",
+        "teams",
+        "mute",
+        "camera"
       ]
     },
     {
@@ -334,6 +470,11 @@
       "permissions": [
         "ai-provider",
         "ai-approvals"
+      ],
+      "category": "ai",
+      "tags": [
+        "mistral",
+        "quota"
       ]
     },
     {
@@ -350,6 +491,11 @@
       "signature": "MEUCIQDskd/QMJoRHpj+WsY1kk9Az5mZLsQugdyEKBPIG5KHQAIgKT3ymWJWsBzNR09d3jAlAOyd65kUzlgATptbx0HOMpQ=",
       "permissions": [
         "pushed-values"
+      ],
+      "category": "dev",
+      "tags": [
+        "iot",
+        "broker"
       ]
     },
     {
@@ -379,7 +525,13 @@
       "sha256": "f198f09eca6280b654ed1872d0e5bb7fa2cf8b91e36678f945640e5f059d80c5",
       "size": 36835,
       "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/obs/obs-1.0.0.zip",
-      "signature": "MEYCIQDKT+PVZ5jMFWUA4q5vJEzgmr3dWdi3sAXSAkGVeET6qQIhAPYhYtYl5JuTFt1QcoD+0rYbR6JWb45UA5+NSYfTw5sF"
+      "signature": "MEYCIQDKT+PVZ5jMFWUA4q5vJEzgmr3dWdi3sAXSAkGVeET6qQIhAPYhYtYl5JuTFt1QcoD+0rYbR6JWb45UA5+NSYfTw5sF",
+      "category": "media",
+      "tags": [
+        "streaming",
+        "recording",
+        "scenes"
+      ]
     },
     {
       "id": "ollama",
@@ -395,6 +547,12 @@
       "signature": "MEUCIHFlkdbc1W/Dq07h2rMRPmYKYR/1H2U8cGlCBgNUnOprAiEAsGtHN1oMks2te9uO7DhpjTBnFjUh/UK/jcswXXkRW54=",
       "permissions": [
         "ai-provider"
+      ],
+      "category": "ai",
+      "tags": [
+        "llm",
+        "quota",
+        "cloud"
       ]
     },
     {
@@ -412,6 +570,11 @@
       "permissions": [
         "ai-provider",
         "ai-approvals"
+      ],
+      "category": "ai",
+      "tags": [
+        "agent",
+        "approval"
       ]
     },
     {
@@ -428,6 +591,11 @@
       "signature": "MEQCIC/MHq+g8JxPkSNalHoKmnumIC+GFZUrkUeFLPvibTUdAiA+LOP54MIJLS74a4jyGua+OrSFseQrpdag6dSuFFJgng==",
       "permissions": [
         "audio-capture"
+      ],
+      "category": "media",
+      "tags": [
+        "audio",
+        "listen"
       ]
     },
     {
@@ -447,6 +615,12 @@
       ],
       "platforms": [
         "windows"
+      ],
+      "category": "system",
+      "tags": [
+        "screen",
+        "monitor",
+        "capture"
       ]
     },
     {
@@ -467,6 +641,11 @@
       ],
       "platforms": [
         "windows"
+      ],
+      "category": "system",
+      "tags": [
+        "microphone",
+        "audio"
       ]
     },
     {
@@ -480,7 +659,13 @@
       "sha256": "16c849dc70387137510346010206a231cae4da1e154f526468865230e77e84ce",
       "size": 74112,
       "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/photo-frame/photo-frame-1.0.0.zip",
-      "signature": "MEQCIF9sMe/x7uDFdqc+J3RBpX2Rf/VDwb/caSwDqOd0oEZ0AiA/5aAW6PD965f2+tHK+awq/fL361a0bd4BC89JaQ2w0g=="
+      "signature": "MEQCIF9sMe/x7uDFdqc+J3RBpX2Rf/VDwb/caSwDqOd0oEZ0AiA/5aAW6PD965f2+tHK+awq/fL361a0bd4BC89JaQ2w0g==",
+      "category": "productivity",
+      "tags": [
+        "photos",
+        "immich",
+        "slideshow"
+      ]
     },
     {
       "id": "pi",
@@ -498,6 +683,11 @@
         "ai-provider",
         "ai-approvals",
         "ai-hooks"
+      ],
+      "category": "ai",
+      "tags": [
+        "agent",
+        "gentle shell"
       ]
     },
     {
@@ -514,6 +704,12 @@
       "signature": "MEUCIE67lUAkuu7FMteb+UcN9uwszyBEgzsPAq//BGHipKqHAiEAopkrwQOnWgm6L+EJsAkTKynWsOd2cSX89HA4yOG9mXU=",
       "permissions": [
         "audio-playback"
+      ],
+      "category": "media",
+      "tags": [
+        "music",
+        "stations",
+        "stream"
       ]
     },
     {
@@ -530,6 +726,11 @@
       "signature": "MEUCIGPGApUeVu0Vkof81BNchu2zT0uAAFOC0fI09gWOI5SAAiEAj71AEsOlW97TKoSKbEPqqPJ4d+MD/5HS93Y5xpRkjLk=",
       "permissions": [
         "audio-capture"
+      ],
+      "category": "media",
+      "tags": [
+        "audio",
+        "visualizer"
       ]
     },
     {
@@ -547,6 +748,11 @@
       "permissions": [
         "oauth",
         "launch"
+      ],
+      "category": "media",
+      "tags": [
+        "music",
+        "playlist"
       ]
     },
     {
@@ -563,6 +769,11 @@
       "signature": "MEUCIBD6f8pS84Phqzjyj47DZIxVP315Ngm+U+WvqWjIytKhAiEAq6xuPsRdlfmtgobt69qNU4JRr8fv2MK5KOI0gduIBts=",
       "permissions": [
         "launch"
+      ],
+      "category": "social",
+      "tags": [
+        "games",
+        "friends"
       ]
     },
     {
@@ -579,6 +790,11 @@
       "signature": "MEYCIQC8K5isQRtDgybQz2rbLQf2lPGeVLSZ9Pj2XfApQijuAgIhAKQzXQFN5RoeVZ4EdtAzAkHadDemqkeUll1LhEyg+DW1",
       "permissions": [
         "input"
+      ],
+      "category": "system",
+      "tags": [
+        "mouse",
+        "touchpad"
       ]
     },
     {
@@ -592,7 +808,12 @@
       "sha256": "e21df428b9076b61c684ecb9850b4a96b4e255913c64d13d8b52f1c2639a6af8",
       "size": 3182,
       "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/upbit/upbit-1.0.0.zip",
-      "signature": "MEUCIQCiU9fK6fgEO79yoUnACh7VIR0M/PdlMvu0p8H1FUyOXAIgNK0qAFjXfrzSrHTTb2iEwYUlQwMg/LglguNSMg4WX48="
+      "signature": "MEUCIQCiU9fK6fgEO79yoUnACh7VIR0M/PdlMvu0p8H1FUyOXAIgNK0qAFjXfrzSrHTTb2iEwYUlQwMg/LglguNSMg4WX48=",
+      "category": "productivity",
+      "tags": [
+        "crypto",
+        "bitcoin"
+      ]
     },
     {
       "id": "website-status",
@@ -605,7 +826,36 @@
       "sha256": "47411db636a14e6a5abdcfd66da73b5cb2ffd14c26f9a2d238a79483db9ecba2",
       "size": 31112,
       "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/website-status/website-status-1.0.0.zip",
-      "signature": "MEQCIAiHsl+A+IQtbri5YLYUlEiuuJaouI9maoWz6b3sLj1/AiAwBGL9jqt2SVow6Ld49fkVi5QmhtTtNl0L28Xtu2sPJg=="
+      "signature": "MEQCIAiHsl+A+IQtbri5YLYUlEiuuJaouI9maoWz6b3sLj1/AiAwBGL9jqt2SVow6Ld49fkVi5QmhtTtNl0L28Xtu2sPJg==",
+      "category": "dev",
+      "tags": [
+        "uptime",
+        "http",
+        "monitor"
+      ]
+    },
+    {
+      "id": "whencode",
+      "name": "WHENCODE",
+      "version": "1.0.0",
+      "description": "WHENCODE 앱과 연결해요: 열린 대화의 상태(작업 중, 승인 대기)를 보여 주고, 버튼으로 창 보이기, 홈, 분할 보기, 사용량 새로고침, 명령 팔레트 명령(계정 전환 등)을 실행해요. WHENCODE 설정에서 'Stream Deck bridge'를 켜 주세요.",
+      "icon": "⌘",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "9e15085b446c94024e522bbc5ad20362fbce1b5aac05c77078f5fa1de1e347e7",
+      "size": 13780,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/whencode-1.0.0.zip",
+      "signature": "MEQCIDEYnvsTJ5T2Rsjn9o4e22Va+8ft+hAOa0XNxa/46XDGAiB8ELwpLYN/4avvBbuIGrEePz18kkw2BugEpRST/+Qwrg==",
+      "permissions": [
+        "input"
+      ],
+      "category": "ai",
+      "tags": [
+        "claude code",
+        "command palette",
+        "conversations",
+        "account"
+      ]
     },
     {
       "id": "windows-notifications",
@@ -624,6 +874,11 @@
       ],
       "platforms": [
         "windows"
+      ],
+      "category": "system",
+      "tags": [
+        "notifications",
+        "toast"
       ]
     },
     {
@@ -637,7 +892,14 @@
       "sha256": "a23eee2fe073b1d3f39fa3ed0bac5a1153ef335c2eed500f63a813f244cdf586",
       "size": 50065,
       "url": "https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/plugins/work-tools/work-tools-1.0.0.zip",
-      "signature": "MEUCIQDHUUJw2wfW7SFXL+nD5PXIRjEx9VNaDNPv7QqQnWGuSgIgHzuV14DW+D94r8NDUn4W4yf9thJv1ek6tap05tI6mUA="
+      "signature": "MEUCIQDHUUJw2wfW7SFXL+nD5PXIRjEx9VNaDNPv7QqQnWGuSgIgHzuV14DW+D94r8NDUn4W4yf9thJv1ek6tap05tI6mUA=",
+      "category": "dev",
+      "tags": [
+        "jira",
+        "linear",
+        "notion",
+        "gitlab"
+      ]
     },
     {
       "id": "workbuddy",
@@ -655,8 +917,13 @@
         "ai-provider",
         "ai-approvals",
         "ai-hooks"
+      ],
+      "category": "ai",
+      "tags": [
+        "agent",
+        "approval"
       ]
     }
   ],
-  "updated": "2026-12-08T04:18:46Z"
+  "updated": "2026-12-08T08:34:29Z"
 }
