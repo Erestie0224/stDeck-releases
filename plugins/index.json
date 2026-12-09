@@ -348,6 +348,446 @@
       ]
     },
     {
+      "id": "lang-ar",
+      "name": "العربية (Arabic)",
+      "version": "1.0.0",
+      "description": "설정 창과 폰·태블릿 패널을 العربية로 보여 주는 언어팩이에요. 설치한 뒤 설정 › 환경 설정 › 언어 설정에서 고르세요.",
+      "icon": "🌐",
+      "author": "stDeck",
+      "minAgent": "0.5.0",
+      "sha256": "b78a441d71f24a0b770f1ca2767edf8e5528a21f3247d54c0ad9a91f652df3ca",
+      "size": 61407,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/lang-ar-1.0.0.zip",
+      "signature": "MEUCIQCurf2geD2jfAdn/Hf2u2vvJ7TmH0LvFNOV46nyh5OLfQIgCV/iHviMTi6flm5QiH3UQ9FweZKVHsauKRj/W56k6P4=",
+      "category": "language",
+      "tags": [
+        "ar",
+        "Arabic",
+        "العربية",
+        "language"
+      ]
+    },
+    {
+      "id": "lang-cs",
+      "name": "Čeština (Czech)",
+      "version": "1.0.0",
+      "description": "설정 창과 폰·태블릿 패널을 Čeština로 보여 주는 언어팩이에요. 설치한 뒤 설정 › 환경 설정 › 언어 설정에서 고르세요.",
+      "icon": "🌐",
+      "author": "stDeck",
+      "minAgent": "0.5.0",
+      "sha256": "e3d0ba9aae3aeb9a79d1da309fc78078c714d6f180762d10933bbd205182a6ab",
+      "size": 56392,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/lang-cs-1.0.0.zip",
+      "signature": "MEUCIQDUEtuLYYNFDcUlLwdi1ObGFzgJZVU2xPdmijKwElzNXAIgEBJHdxn/L9PUdznRd3BwCqYvh2jTXdC6yv5YEgItyEI=",
+      "category": "language",
+      "tags": [
+        "cs",
+        "Czech",
+        "Čeština",
+        "language"
+      ]
+    },
+    {
+      "id": "lang-de",
+      "name": "Deutsch (German)",
+      "version": "1.0.0",
+      "description": "설정 창과 폰·태블릿 패널을 Deutsch로 보여 주는 언어팩이에요. 설치한 뒤 설정 › 환경 설정 › 언어 설정에서 고르세요.",
+      "icon": "🌐",
+      "author": "stDeck",
+      "minAgent": "0.5.0",
+      "sha256": "303a49554bd92dc8614b0feb93dcc05bc973e66f95eca4b282c3e4cbf23a1594",
+      "size": 55238,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/lang-de-1.0.0.zip",
+      "signature": "MEUCIEFrE17axzW6vjtCF3s1agFeEWfuI4LvdmIt3gCsPQHPAiEA3GoacbLJ8gBAJGUXrSOCN1iCwyjuRLRQfaDw0kSlCS8=",
+      "category": "language",
+      "tags": [
+        "de",
+        "German",
+        "Deutsch",
+        "language"
+      ]
+    },
+    {
+      "id": "lang-el",
+      "name": "Ελληνικά (Greek)",
+      "version": "1.0.0",
+      "description": "설정 창과 폰·태블릿 패널을 Ελληνικά로 보여 주는 언어팩이에요. 설치한 뒤 설정 › 환경 설정 › 언어 설정에서 고르세요.",
+      "icon": "🌐",
+      "author": "stDeck",
+      "minAgent": "0.5.0",
+      "sha256": "b87d56b86014d558333c5f319eba248006df0a0114dce9a142e6130a37c1a588",
+      "size": 65753,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/lang-el-1.0.0.zip",
+      "signature": "MEUCIQDEeNxjsUpIteKe6AHzt7G0DYOkjU9oMSAudg+2eyEgsQIge3ZBIIRbVLnqN1lBSMtCUIx74RgeqjJLaAisfGhBZeE=",
+      "category": "language",
+      "tags": [
+        "el",
+        "Greek",
+        "Ελληνικά",
+        "language"
+      ]
+    },
+    {
+      "id": "lang-es",
+      "name": "Español (Spanish)",
+      "version": "1.0.0",
+      "description": "설정 창과 폰·태블릿 패널을 Español로 보여 주는 언어팩이에요. 설치한 뒤 설정 › 환경 설정 › 언어 설정에서 고르세요.",
+      "icon": "🌐",
+      "author": "stDeck",
+      "minAgent": "0.5.0",
+      "sha256": "140f841af5b63048b647c89d0be7a9b9039aebf4f8744b8bb5f0af4b421c92c5",
+      "size": 54051,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/lang-es-1.0.0.zip",
+      "signature": "MEUCIQD4ZgIZcND4LA/FChvpE9lvw9NactoYpPVfQp7VR95bqgIgUlUR/R1RC0RULbq9loRi4OpbDxQRUrZ8Iquor4+KTTk=",
+      "category": "language",
+      "tags": [
+        "es",
+        "Spanish",
+        "Español",
+        "language"
+      ]
+    },
+    {
+      "id": "lang-fr",
+      "name": "Français (French)",
+      "version": "1.0.0",
+      "description": "설정 창과 폰·태블릿 패널을 Français로 보여 주는 언어팩이에요. 설치한 뒤 설정 › 환경 설정 › 언어 설정에서 고르세요.",
+      "icon": "🌐",
+      "author": "stDeck",
+      "minAgent": "0.5.0",
+      "sha256": "177b6dc71eaf90f22c2b7118ebe5d86da6887fe1801b086eb885a9b4c932a5ff",
+      "size": 54780,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/lang-fr-1.0.0.zip",
+      "signature": "MEQCICdxlDr8izaTbhKLPO+BrK+W/MU/NQNa/BIsMk5P6edDAiBXs0dG3q8H18DO5j9j3MWsKD1TwxUrg+cZAgpGknCyoQ==",
+      "category": "language",
+      "tags": [
+        "fr",
+        "French",
+        "Français",
+        "language"
+      ]
+    },
+    {
+      "id": "lang-hi",
+      "name": "हिन्दी (Hindi)",
+      "version": "1.0.0",
+      "description": "설정 창과 폰·태블릿 패널을 हिन्दी로 보여 주는 언어팩이에요. 설치한 뒤 설정 › 환경 설정 › 언어 설정에서 고르세요.",
+      "icon": "🌐",
+      "author": "stDeck",
+      "minAgent": "0.5.0",
+      "sha256": "f13bb88dc52c479cdfef390c3d609936a5637f8cd87968af13e632fdb53fdded",
+      "size": 63714,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/lang-hi-1.0.0.zip",
+      "signature": "MEUCIHWuSNa+Qgq0J7/qFyap8u1+ce8s8tlfhCBGDIjoxvLMAiEAoKdprS3Z+d67b+yYEraEwoTgNFHQcFG9lSkX8+mdczo=",
+      "category": "language",
+      "tags": [
+        "hi",
+        "Hindi",
+        "हिन्दी",
+        "language"
+      ]
+    },
+    {
+      "id": "lang-id",
+      "name": "Bahasa Indonesia (Indonesian)",
+      "version": "1.0.0",
+      "description": "설정 창과 폰·태블릿 패널을 Bahasa Indonesia로 보여 주는 언어팩이에요. 설치한 뒤 설정 › 환경 설정 › 언어 설정에서 고르세요.",
+      "icon": "🌐",
+      "author": "stDeck",
+      "minAgent": "0.5.0",
+      "sha256": "c2209a3e744313dded14625384b5fad1a2f45f42a214cede47609ffcbb08724b",
+      "size": 50823,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/lang-id-1.0.0.zip",
+      "signature": "MEYCIQCJ8jqU/DA2zIfqsQx73+PAJh/u4piP6zT2S42kWCZpJgIhALEPte+8DqvN1YUiO2QFGZsQCQiQAEHvR2wqKLvesnQO",
+      "category": "language",
+      "tags": [
+        "id",
+        "Indonesian",
+        "Bahasa Indonesia",
+        "language"
+      ]
+    },
+    {
+      "id": "lang-it",
+      "name": "Italiano (Italian)",
+      "version": "1.0.0",
+      "description": "설정 창과 폰·태블릿 패널을 Italiano로 보여 주는 언어팩이에요. 설치한 뒤 설정 › 환경 설정 › 언어 설정에서 고르세요.",
+      "icon": "🌐",
+      "author": "stDeck",
+      "minAgent": "0.5.0",
+      "sha256": "bca51727acff33e93286e7272086d3113063ac387ad7ace086b5a41e35b3791f",
+      "size": 53382,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/lang-it-1.0.0.zip",
+      "signature": "MEUCIQDCdYEQF+H91NrH8s/H/FJ1JqtzBMrlss1RYyD4ynBvxgIgPMpz5IigXzrJiCMAVI0XFab+mb5qXoeg514uvW4OKBI=",
+      "category": "language",
+      "tags": [
+        "it",
+        "Italian",
+        "Italiano",
+        "language"
+      ]
+    },
+    {
+      "id": "lang-ja",
+      "name": "日本語 (Japanese)",
+      "version": "1.0.0",
+      "description": "설정 창과 폰·태블릿 패널을 日本語로 보여 주는 언어팩이에요. 설치한 뒤 설정 › 환경 설정 › 언어 설정에서 고르세요.",
+      "icon": "🌐",
+      "author": "stDeck",
+      "minAgent": "0.5.0",
+      "sha256": "ca9979a02393022414665446f7ce92de80b68db3007afb78ddfe1eba607749c1",
+      "size": 59012,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/lang-ja-1.0.0.zip",
+      "signature": "MEUCIGHtlyDa+2x8yNJ+QSfH0XlBESqqmjhmpdsUlhhqaCdoAiEA5qavtXFr3rlqzcFWWQL5OCKlYSeOZIZN+5mpKK1XOs4=",
+      "category": "language",
+      "tags": [
+        "ja",
+        "Japanese",
+        "日本語",
+        "language"
+      ]
+    },
+    {
+      "id": "lang-nl",
+      "name": "Nederlands (Dutch)",
+      "version": "1.0.0",
+      "description": "설정 창과 폰·태블릿 패널을 Nederlands로 보여 주는 언어팩이에요. 설치한 뒤 설정 › 환경 설정 › 언어 설정에서 고르세요.",
+      "icon": "🌐",
+      "author": "stDeck",
+      "minAgent": "0.5.0",
+      "sha256": "c841f0c48ac484a1a591126e17dafaf48ac851d464c0bf2f2649416e1957a155",
+      "size": 53232,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/lang-nl-1.0.0.zip",
+      "signature": "MEUCIQCPORHlofCtwWku4SMjxMbV0wsVnmZuNAHfWv3R9v29bwIgPQbNs8GUFzAXoMqGeN0fLLyLwCGjdZDj8P3WeJSvXpM=",
+      "category": "language",
+      "tags": [
+        "nl",
+        "Dutch",
+        "Nederlands",
+        "language"
+      ]
+    },
+    {
+      "id": "lang-pl",
+      "name": "Polski (Polish)",
+      "version": "1.0.0",
+      "description": "설정 창과 폰·태블릿 패널을 Polski로 보여 주는 언어팩이에요. 설치한 뒤 설정 › 환경 설정 › 언어 설정에서 고르세요.",
+      "icon": "🌐",
+      "author": "stDeck",
+      "minAgent": "0.5.0",
+      "sha256": "9657b27be5854b5c51a60e8c761ba5fac05b07aecf5c324e69e23b5e8295ccd3",
+      "size": 55274,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/lang-pl-1.0.0.zip",
+      "signature": "MEQCIAENHXBg3RKnChf3zcWzDA8fS/Tm11Wvqc61+UnzZ2KdAiAqZbymrFmkie0EbmBuXHJsEuWbs+15bH16EycipB0xuw==",
+      "category": "language",
+      "tags": [
+        "pl",
+        "Polish",
+        "Polski",
+        "language"
+      ]
+    },
+    {
+      "id": "lang-pt",
+      "name": "Português (Portuguese)",
+      "version": "1.0.0",
+      "description": "설정 창과 폰·태블릿 패널을 Português로 보여 주는 언어팩이에요. 설치한 뒤 설정 › 환경 설정 › 언어 설정에서 고르세요.",
+      "icon": "🌐",
+      "author": "stDeck",
+      "minAgent": "0.5.0",
+      "sha256": "4c720f6d29a112951a4f53c35a1e5fc81edab2822e5d046eeb04bfee4aae1b42",
+      "size": 53869,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/lang-pt-1.0.0.zip",
+      "signature": "MEUCIQDLAZUa5IN2pC2EX5doZiOO+PLywjqxIImYgnzezRKgngIgUcWdeGsJTCC6O+JbRHce/Y018a2nPSYSZU0KfpI3KUI=",
+      "category": "language",
+      "tags": [
+        "pt",
+        "Portuguese",
+        "Português",
+        "language"
+      ]
+    },
+    {
+      "id": "lang-pt-br",
+      "name": "Português (Brasil) (Portuguese (Brazil))",
+      "version": "1.0.0",
+      "description": "설정 창과 폰·태블릿 패널을 Português (Brasil)로 보여 주는 언어팩이에요. 설치한 뒤 설정 › 환경 설정 › 언어 설정에서 고르세요.",
+      "icon": "🌐",
+      "author": "stDeck",
+      "minAgent": "0.5.0",
+      "sha256": "d80fba0d656f083892676a61e0912b85c843cd2549b0935c39e201198b2dad66",
+      "size": 53131,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/lang-pt-br-1.0.0.zip",
+      "signature": "MEQCIB7imi2ZZJeKHEwI6QlsFocWCF3r/fKwdUEV6pqJqc9bAiA4ewLH1tVfe5tK22ItTwfUx5XubI9FM1kX3dyU/D1Q1Q==",
+      "category": "language",
+      "tags": [
+        "pt-BR",
+        "Portuguese (Brazil)",
+        "Português (Brasil)",
+        "language"
+      ]
+    },
+    {
+      "id": "lang-ro",
+      "name": "Română (Romanian)",
+      "version": "1.0.0",
+      "description": "설정 창과 폰·태블릿 패널을 Română로 보여 주는 언어팩이에요. 설치한 뒤 설정 › 환경 설정 › 언어 설정에서 고르세요.",
+      "icon": "🌐",
+      "author": "stDeck",
+      "minAgent": "0.5.0",
+      "sha256": "02c748aa152b8aa21e243d50e39113725e1824417f166c5d75efeb0fec1bc081",
+      "size": 53953,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/lang-ro-1.0.0.zip",
+      "signature": "MEYCIQCgIpN1iTvWxDYDYm6fxITwoiiin+yH/QVJIWGama8C+gIhAMS1+YuWD9rPhUjuBE6adEaRFkzGria+YXtmmxCCkIIf",
+      "category": "language",
+      "tags": [
+        "ro",
+        "Romanian",
+        "Română",
+        "language"
+      ]
+    },
+    {
+      "id": "lang-ru",
+      "name": "Русский (Russian)",
+      "version": "1.0.0",
+      "description": "설정 창과 폰·태블릿 패널을 Русский로 보여 주는 언어팩이에요. 설치한 뒤 설정 › 환경 설정 › 언어 설정에서 고르세요.",
+      "icon": "🌐",
+      "author": "stDeck",
+      "minAgent": "0.5.0",
+      "sha256": "50406b17887b6dc74e7189eff48d1c80b89a3e669ea6b1c8fdf341363017a214",
+      "size": 65878,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/lang-ru-1.0.0.zip",
+      "signature": "MEQCIAGJGN0AgowLhxBcXnpzpWtuVMGxLy8pKNzZWi4YShzAAiA/BaUuOBHOTyfmfcJ/KhY4oqt6GxiAIjzxTxu3wqNe6Q==",
+      "category": "language",
+      "tags": [
+        "ru",
+        "Russian",
+        "Русский",
+        "language"
+      ]
+    },
+    {
+      "id": "lang-th",
+      "name": "ไทย (Thai)",
+      "version": "1.0.0",
+      "description": "설정 창과 폰·태블릿 패널을 ไทย로 보여 주는 언어팩이에요. 설치한 뒤 설정 › 환경 설정 › 언어 설정에서 고르세요.",
+      "icon": "🌐",
+      "author": "stDeck",
+      "minAgent": "0.5.0",
+      "sha256": "7d617e2ce2bf5a05c00360dd0a29f46be5efb7d172eef2a2a7a733db4b09f4e3",
+      "size": 62217,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/lang-th-1.0.0.zip",
+      "signature": "MEUCIQDh19l9W4y3jsFoYsLvhGcy7jaGwBFq2/Qml3WoFDKjFAIgA+6yII9rlD8hI/Nq2iyYZBVU0pC6JADlPLLfzhxX7cw=",
+      "category": "language",
+      "tags": [
+        "th",
+        "Thai",
+        "ไทย",
+        "language"
+      ]
+    },
+    {
+      "id": "lang-tr",
+      "name": "Türkçe (Turkish)",
+      "version": "1.0.0",
+      "description": "설정 창과 폰·태블릿 패널을 Türkçe로 보여 주는 언어팩이에요. 설치한 뒤 설정 › 환경 설정 › 언어 설정에서 고르세요.",
+      "icon": "🌐",
+      "author": "stDeck",
+      "minAgent": "0.5.0",
+      "sha256": "13a8acd695de1225eeeacc6104069bed62abb90cbc0a1fe2147acaf92f1cfdee",
+      "size": 53710,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/lang-tr-1.0.0.zip",
+      "signature": "MEUCIEd0fDLg5kVko9KfcyN9Q285T9qpdADXr5C4ZQe9nRB5AiEAj4ZW68U05sbswRwvwjGRQxQ0gy8+qH2Ct3T1YAwpw34=",
+      "category": "language",
+      "tags": [
+        "tr",
+        "Turkish",
+        "Türkçe",
+        "language"
+      ]
+    },
+    {
+      "id": "lang-uk",
+      "name": "Українська (Ukrainian)",
+      "version": "1.0.0",
+      "description": "설정 창과 폰·태블릿 패널을 Українська로 보여 주는 언어팩이에요. 설치한 뒤 설정 › 환경 설정 › 언어 설정에서 고르세요.",
+      "icon": "🌐",
+      "author": "stDeck",
+      "minAgent": "0.5.0",
+      "sha256": "74a76da8b4b7d8026263bd8e772bc4773592bc0cb4733b01506629488a7a8209",
+      "size": 65166,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/lang-uk-1.0.0.zip",
+      "signature": "MEQCIEDIitBULTxscPCYBmF5iq6lncUDbNynnoNXEoY8xq/AAiBXnANQo5cqw2SUiUwON78l7UVCybBlSeh5pIwC5KfaSQ==",
+      "category": "language",
+      "tags": [
+        "uk",
+        "Ukrainian",
+        "Українська",
+        "language"
+      ]
+    },
+    {
+      "id": "lang-vi",
+      "name": "Tiếng Việt (Vietnamese)",
+      "version": "1.0.0",
+      "description": "설정 창과 폰·태블릿 패널을 Tiếng Việt로 보여 주는 언어팩이에요. 설치한 뒤 설정 › 환경 설정 › 언어 설정에서 고르세요.",
+      "icon": "🌐",
+      "author": "stDeck",
+      "minAgent": "0.5.0",
+      "sha256": "37fc3bd75e8e9dbb99b86d63dc3eb124dc94b9385bc50350292a64762b7e0f4e",
+      "size": 54066,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/lang-vi-1.0.0.zip",
+      "signature": "MEUCIQCVI+KTbRnd2PFZEfTc+ca1vPiEFOdtam3HeQpbBBcJgwIgMFNjv2LRiK4QE1lEGWIp9hnL0uxnShpQnoYGkv5V/Gc=",
+      "category": "language",
+      "tags": [
+        "vi",
+        "Vietnamese",
+        "Tiếng Việt",
+        "language"
+      ]
+    },
+    {
+      "id": "lang-zh",
+      "name": "中文 (简体) (Chinese)",
+      "version": "1.0.0",
+      "description": "설정 창과 폰·태블릿 패널을 中文 (简体)로 보여 주는 언어팩이에요. 설치한 뒤 설정 › 환경 설정 › 언어 설정에서 고르세요.",
+      "icon": "🌐",
+      "author": "stDeck",
+      "minAgent": "0.5.0",
+      "sha256": "bf80c077184b854e93b1462ab15e95a48ff5e15383e2d3a6377470432a47b9c2",
+      "size": 57762,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/lang-zh-1.0.0.zip",
+      "signature": "MEUCIQDVKlM0CEtJhVfqWjU+WNXk0okCUrmN5v5NoH/eF/cRLwIgH+EACPGWISFcHPCUGsgezb9kii5lXSlxDIk0G5fXbnU=",
+      "category": "language",
+      "tags": [
+        "zh",
+        "Chinese",
+        "中文 (简体)",
+        "language"
+      ]
+    },
+    {
+      "id": "lang-zh-hant",
+      "name": "中文（繁體） (Traditional Chinese)",
+      "version": "1.0.0",
+      "description": "설정 창과 폰·태블릿 패널을 中文（繁體）로 보여 주는 언어팩이에요. 설치한 뒤 설정 › 환경 설정 › 언어 설정에서 고르세요.",
+      "icon": "🌐",
+      "author": "stDeck",
+      "minAgent": "0.5.0",
+      "sha256": "dd94316d0abbf1befbe7ec14f96dc47ff8c1253fd55d19455fdff2ae119dfdaf",
+      "size": 56195,
+      "url": "https://github.com/Erestie0224/stDeck-releases/releases/download/plugins/lang-zh-hant-1.0.0.zip",
+      "signature": "MEQCIG2UA2FpKYjHqRSE6pCq36r/fE3LjnsCf6neD9fCFbKYAiBb3TJoACFg4qvFpj22TI+Hdr2g46Q9uWmQBgF1hFZOsg==",
+      "category": "language",
+      "tags": [
+        "zh-Hant",
+        "Traditional Chinese",
+        "中文（繁體）",
+        "language"
+      ]
+    },
+    {
       "id": "llama-swap",
       "name": "llama-swap",
       "version": "1.0.0",
@@ -925,5 +1365,5 @@
       ]
     }
   ],
-  "updated": "2026-12-08T08:34:29Z"
+  "updated": "2026-12-09T01:11:07Z"
 }
