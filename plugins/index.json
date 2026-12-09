@@ -1153,6 +1153,28 @@
       ]
     },
     {
+      "id": "razer",
+      "name": "Razer 기기",
+      "version": "1.0.0",
+      "description": "Razer 마우스·키보드·헤드셋의 배터리 잔량과 충전 상태를 폰에 보여줘요. 무선 수신기(동글)·USB로 연결됐으면 기기에 직접 묻고, 블루투스면 Windows가 아는 값을, Razer Synapse가 있으면 Synapse의 기록도 읽어서 어떤 방식으로 연결돼 있든 보여줘요. 배터리가 정해 둔 값보다 줄면 알림을 보내고, 자동화 규칙에 'Razer 배터리 부족' 조건을 더해요.",
+      "icon": "🐍",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "736181c9dece7cfa4bd92d2685cd14785a2fefb2ea6f2f966171a2a8f60852e1",
+      "size": 28457,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/razer-1.0.0.zip",
+      "signature": "MEYCIQC6RI7R3dvdOp8LzzbJTNiNo2Uf/QzzMx3Wsu/Y7uXJlgIhAJ3W5xn1uNfgHeIJ474HcWuSvqYWSoHItjlHsqG3tOcv",
+      "category": "system",
+      "tags": [
+        "razer",
+        "synapse",
+        "battery",
+        "mouse",
+        "headset",
+        "bluetooth"
+      ]
+    },
+    {
       "id": "spectrum",
       "name": "스펙트럼 막대",
       "version": "1.0.0",
@@ -1365,5 +1387,5 @@
       ]
     }
   ],
-  "updated": "2026-12-09T05:12:07Z"
+  "updated": "2026-12-09T06:16:25Z"
 }
