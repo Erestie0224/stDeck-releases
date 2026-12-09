@@ -812,15 +812,15 @@
     {
       "id": "logitech",
       "name": "로지텍 기기",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "로지텍 G HUB가 아는 마우스, 키보드, 헤드셋의 배터리 잔량, 충전 상태, 남은 사용 시간을 폰에 보여줘요. 배터리가 정해 둔 값보다 줄면 알림을 보내고, 자동화 규칙에 '로지텍 배터리 부족' 조건을 더해요. 이 PC에 G HUB가 켜져 있어야 해요.",
       "icon": "🖱️",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "0eaf45de049629195bb197aa261fc8b086b265a0a389c393df56c0d6c78893cb",
-      "size": 16908,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/logitech-1.0.0.zip",
-      "signature": "MEYCIQCt4bCzXcd7+RLR7soPblrdJWwll8jztBzyJ8+JlmKpTgIhAOdDBnW4obb6LBMozbJXS2SuYXzkZi1UYtjNR6RfixnT",
+      "sha256": "a99dfed2b58e55bcfd6edf3158446df87b1465b7da2f4fe9b82613bfcb3753fb",
+      "size": 17269,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/logitech-1.0.1.zip",
+      "signature": "MEUCIHI4lN5FUY3DB7gpZ00UyOkOtEYiR58C2ryE7akxk7YqAiEAxUI/mAP3IeCdG7OWPUp3Iuqq1yU3X/HD0v6FsXePFPE=",
       "category": "system",
       "tags": [
         "logitech",
@@ -1388,5 +1388,5 @@
       ]
     }
   ],
-  "updated": "2026-12-09T06:51:47Z"
+  "updated": "2026-12-09T07:08:41Z"
 }
