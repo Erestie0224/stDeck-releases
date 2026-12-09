@@ -72,15 +72,15 @@
     {
       "id": "claude",
       "name": "Claude",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "description": "Claude Code를 stDeck에 연결해요: 사용량 한도(5시간·주간)와 실행 중인 세션을 AI 위젯에 보여주고, 훅을 설치하면 Claude Code의 권한 요청과 질문을 폰에서 허용·거부하거나 답하고, 턴이 끝나면 폰에서 답장할 수 있어요. API 가격으로 환산한 Claude 비용 위젯도 있어요. 대화 내용은 켰을 때만 내 폰에 보내요.",
       "icon": "✳️",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "b71dfe9cdf1780484dafc9b13627e52d742b013ed91a153997b9cc47d20b7aad",
-      "size": 101824,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/claude-1.0.4.zip",
-      "signature": "MEUCIQCIhBJVThE587Y32nqXUv6p8He6OqtM93OWF/IS6g44AgIgMovNasYWa0RMLcB/DskpjK7grVE1DgEv6hbaCM6PqOQ=",
+      "sha256": "3a937db991be6608dff0aafc246f11ffc10f1ba09e730e142660e9cb95094234",
+      "size": 102423,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/claude-1.0.5.zip",
+      "signature": "MEUCIQDky1EWuTDQl4jf4USV6Lv4efI2kGUxE3SzIM7OYzFT+wIgIlRnUJq/bohLalnqx6cAhpIII095ohWoW+RzQ7MwA5E=",
       "permissions": [
         "ai-provider",
         "ai-approvals",
@@ -812,15 +812,15 @@
     {
       "id": "logitech",
       "name": "로지텍 기기",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "로지텍 G HUB가 아는 마우스, 키보드, 헤드셋의 배터리 잔량, 충전 상태, 남은 사용 시간을 폰에 보여줘요. 배터리가 정해 둔 값보다 줄면 알림을 보내고, 자동화 규칙에 '로지텍 배터리 부족' 조건을 더해요. 이 PC에 G HUB가 켜져 있어야 해요.",
       "icon": "🖱️",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "a99dfed2b58e55bcfd6edf3158446df87b1465b7da2f4fe9b82613bfcb3753fb",
-      "size": 17269,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/logitech-1.0.1.zip",
-      "signature": "MEUCIHI4lN5FUY3DB7gpZ00UyOkOtEYiR58C2ryE7akxk7YqAiEAxUI/mAP3IeCdG7OWPUp3Iuqq1yU3X/HD0v6FsXePFPE=",
+      "sha256": "a8647c2b457c19d1c2162cfea5567a408cde0e2b3816e765c30e62f7a773b698",
+      "size": 17551,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/logitech-1.0.2.zip",
+      "signature": "MEQCIE929mzhqMxvD8hmaa77BSlzJWND6XGlhu6+2CjLr5TvAiBygTnltwi6I/V4o+AnE1GigWPtn0+NG08d7slppaAFHQ==",
       "category": "system",
       "tags": [
         "logitech",
@@ -1388,5 +1388,5 @@
       ]
     }
   ],
-  "updated": "2026-12-09T07:08:41Z"
+  "updated": "2026-12-09T08:10:07Z"
 }
