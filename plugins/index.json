@@ -941,18 +941,19 @@
     {
       "id": "news",
       "name": "뉴스",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "RSS·Atom 뉴스 피드의 헤드라인을 폰에 보여줘요. 피드는 이 PC가 15분에 한 번까지만 가져오고, 주소는 PC에만 있어요. 켜 두면 헤드라인을 탭해 PC 브라우저에서 기사를 열어요.",
       "icon": "📰",
       "author": "stDeck",
       "minAgent": "0.2.0",
-      "sha256": "a5373f5ff978806872ec460bf64e474510aa3395f12ff542b31d206bb44c8f84",
-      "size": 43517,
-      "url": "https://raw.githubusercontent.com/ErestieDev/stDeck-releases/main/plugins/news/news-1.0.0.zip",
-      "signature": "MEUCIDVGPTcE++/tNIctZ+JL5n2648Cx8g+NaplrO9b5CJv5AiEA2sIzY2F2sXwSSWRdS6lRm1ythPEMcMtTxEr6fbuF3OM=",
+      "sha256": "a98482e0184618f3f141d4ff537ab253624bcda89ac97dea1783d3814e391cdd",
+      "size": 43523,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/news-1.0.1.zip",
+      "signature": "MEUCICUpYpRJ+uRaVTnau/cFMsVfoV/hi3VGXyjq0nuqBJGIAiEAj2YxA3rHxQZ+wV2xVzyUlP65XOzsTdRHI3QZwXRhLQk=",
       "permissions": [
         "launch"
-      ]
+      ],
+      "category": "media"
     },
     {
       "id": "obs",
@@ -1387,5 +1388,5 @@
       ]
     }
   ],
-  "updated": "2026-12-09T06:45:35Z"
+  "updated": "2026-12-09T06:51:47Z"
 }
