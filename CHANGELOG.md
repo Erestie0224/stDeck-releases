@@ -94,4 +94,4 @@ stDeck의 첫 버전입니다.
 - Android 앱 패키지 이름은 `com.erestie.stdeck`입니다.
 - 중국 주식 포럼, Hacker News, Slack, 3D 프린터(Klipper·Bambu·OctoPrint), 글자 시계, 기도 시간, 펫, 이퀄라이저, 외부 믹서,
   Plex, MIDI/OSC, iOS 앱, Scoop·winget·macOS .dmg 배포를 제거했습니다.
-- 설치 파일과 업데이트는 [stDeck-releases](https://github.com/Erestie0224/stDeck-releases)에서 받습니다.
+- 설치 파일과 업데이트는 [stDeck-releases](https://github.com/ErestieDev/stDeck-releases)에서 받습니다.

@@ -5,11 +5,11 @@
 .DESCRIPTION
   Run it from a normal PowerShell window (not "Run as administrator"):
 
-    irm https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/setup.ps1 | iex
+    irm https://raw.githubusercontent.com/ErestieDev/stDeck-releases/main/setup.ps1 | iex
 
   With options:
 
-    & ([scriptblock]::Create((irm https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/setup.ps1))) -NoPhone
+    & ([scriptblock]::Create((irm https://raw.githubusercontent.com/ErestieDev/stDeck-releases/main/setup.ps1))) -NoPhone
 
   What it does, asking first before anything outside the stDeck folders:
     1. Checks this PC (Windows 10/11 x64 or Windows 11 ARM64) and finds the latest stDeck release.
@@ -48,7 +48,7 @@ param(
     [switch]$AllowAdministrator
 )
 
-$Repo = 'Erestie0224/stDeck-releases'
+$Repo = 'ErestieDev/stDeck-releases'
 $Package = 'com.erestie.stdeck'
 $SettingsUrl = 'http://127.0.0.1:8765'
 

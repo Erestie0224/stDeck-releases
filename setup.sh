@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # stDeck setup for Linux and macOS: installs the latest release, everything it needs, and the phone app.
 #
-#   curl -fsSL https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/setup.sh | bash
-#   curl -fsSL https://raw.githubusercontent.com/Erestie0224/stDeck-releases/main/setup.sh | bash -s -- --no-phone
+#   curl -fsSL https://raw.githubusercontent.com/ErestieDev/stDeck-releases/main/setup.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/ErestieDev/stDeck-releases/main/setup.sh | bash -s -- --no-phone
 #
 # Run it as yourself, not with sudo: it asks for sudo only to install packages, and asks first.
 # Running it again updates stDeck or repairs the installation; settings are kept.
@@ -18,7 +18,7 @@
 #   --dry-run           download and check everything, show what would happen, change nothing
 set -euo pipefail
 
-repo="Erestie0224/stDeck-releases"
+repo="ErestieDev/stDeck-releases"
 package="com.erestie.stdeck"
 settings_url="http://127.0.0.1:8765"
 
