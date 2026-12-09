@@ -72,15 +72,15 @@
     {
       "id": "claude",
       "name": "Claude",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": "Claude Code를 stDeck에 연결해요: 사용량 한도(5시간·주간)와 실행 중인 세션을 AI 위젯에 보여주고, 훅을 설치하면 Claude Code의 권한 요청과 질문을 폰에서 허용·거부하거나 답하고, 턴이 끝나면 폰에서 답장할 수 있어요. API 가격으로 환산한 Claude 비용 위젯도 있어요. 대화 내용은 켰을 때만 내 폰에 보내요.",
       "icon": "✳️",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "21cdb75dec8f5df5483945dd5cb2f5d1f056d234f02ef200a0f51d6113a42d4c",
-      "size": 100293,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/claude-1.0.2.zip",
-      "signature": "MEQCIGhOFy8J5GTKkaPHnCvJ7RQCrd5OnmMjcvUqIXukMK/TAiBGTjtKDTRp5cHbxhrN10+CkVpwqb617akDwqAGbjgLSA==",
+      "sha256": "59bee2478ded99bd28efc898e114d1eb8a6d71d5e2ebf383bf9638c3a8f09f17",
+      "size": 100361,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/claude-1.0.3.zip",
+      "signature": "MEYCIQCXCaG2fyUVEwI+kwBjuz0j+1q2P04f1sVXnlA4RmRYRgIhAI7g1aUy8zSF5pYdTP98Ft6N40gnu5dJcHBsfRtF6Z5N",
       "permissions": [
         "ai-provider",
         "ai-approvals",
@@ -1277,15 +1277,15 @@
     {
       "id": "whencode",
       "name": "WHENCODE",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "WHENCODE 앱과 연결해요: 열린 대화의 상태(작업 중, 승인 대기)를 보여 주고, 버튼으로 창 보이기, 홈, 분할 보기, 사용량 새로고침, 명령 팔레트 명령(계정 전환 등)을 실행해요. WHENCODE 설정에서 'Stream Deck bridge'를 켜 주세요.",
       "icon": "⌘",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "9e15085b446c94024e522bbc5ad20362fbce1b5aac05c77078f5fa1de1e347e7",
-      "size": 13780,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/whencode-1.0.0.zip",
-      "signature": "MEQCIDEYnvsTJ5T2Rsjn9o4e22Va+8ft+hAOa0XNxa/46XDGAiB8ELwpLYN/4avvBbuIGrEePz18kkw2BugEpRST/+Qwrg==",
+      "sha256": "c2e225db49e0596752734748e29d5bcf4a6b4149a08626b9f4148d007274d0da",
+      "size": 16887,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/whencode-1.0.1.zip",
+      "signature": "MEQCIHJfWkBCTeKE3Xhbyp/O0b5KQ4OZsHwxUS4ERCnFzftmAiA0BFMM1Uep792r+OB/PECyPmww0tKomamL4AdFqZrp1w==",
       "permissions": [
         "input"
       ],
@@ -1365,5 +1365,5 @@
       ]
     }
   ],
-  "updated": "2026-12-09T02:18:15Z"
+  "updated": "2026-12-09T05:12:07Z"
 }
