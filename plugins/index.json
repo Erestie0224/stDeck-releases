@@ -72,15 +72,15 @@
     {
       "id": "claude",
       "name": "Claude",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "description": "Claude Code를 stDeck에 연결해요: 사용량 한도(5시간·주간)와 실행 중인 세션을 AI 위젯에 보여주고, 훅을 설치하면 Claude Code의 권한 요청과 질문을 폰에서 허용·거부하거나 답하고, 턴이 끝나면 폰에서 답장할 수 있어요. API 가격으로 환산한 Claude 비용 위젯도 있어요. 대화 내용은 켰을 때만 내 폰에 보내요.",
       "icon": "✳️",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "795f2aa9b82402a034b352717c52bdd0b88500c6cb8d2cbd01f8700467cb8219",
-      "size": 102452,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/claude-1.0.6.zip",
-      "signature": "MEUCIQCJ/wMzigzyhOlOswcZfsd6dRdkBl9fPvwsp9Ey3214RAIgDrZA644fDdxU0Rmix24hWVgWsj0SUkt77WZSvlAT3Iw=",
+      "sha256": "ab33b8b30e24812e4dbeeb93a6d0efc910910b265ebb7f9f71726c2abb5c715f",
+      "size": 105243,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/claude-1.0.7.zip",
+      "signature": "MEUCIQDGFbzcREZvC0IDlUWRNE1jQf5P3Hws9mo+cMUqsyqBEgIgMNymD+2gt0kCpB30LkHFOhlAY3cVuI3uCY5tz5vE1h8=",
       "permissions": [
         "ai-provider",
         "ai-approvals",
@@ -1616,5 +1616,5 @@
       ]
     }
   ],
-  "updated": "2026-12-10T02:05:26Z"
+  "updated": "2026-12-10T02:39:18Z"
 }
