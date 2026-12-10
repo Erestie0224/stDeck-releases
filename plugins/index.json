@@ -171,6 +171,29 @@
       ]
     },
     {
+      "id": "command",
+      "name": "명령",
+      "version": "1.0.0",
+      "description": "N초마다 PC에서 명령을 실행하고 출력을 위젯에 보여줘요(Windows는 PowerShell, Linux는 bash, macOS는 zsh). 명령은 이 PC에만 남아요.",
+      "icon": "💻",
+      "author": "stDeck",
+      "minAgent": "0.5.11",
+      "sha256": "16bac3bab15c66139dabf1ee0da33725ee79b1049b4009d9cdcc22b8ca13ff0d",
+      "size": 11311,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/command-1.0.0.zip",
+      "signature": "MEUCIC8v3URynA60yP4bNMm42/C4W/rxPhZHUB7bEK4ryJCMAiEAi08CG2uGodN/f/MoEg3N1xRd2W8np8zBsp8DORaPITY=",
+      "permissions": [
+        "commands"
+      ],
+      "category": "dev",
+      "tags": [
+        "command",
+        "shell",
+        "powershell",
+        "script"
+      ]
+    },
+    {
       "id": "copilot",
       "name": "GitHub Copilot CLI",
       "version": "1.0.0",
@@ -218,6 +241,28 @@
       ]
     },
     {
+      "id": "dev-servers",
+      "name": "개발 서버",
+      "version": "1.0.0",
+      "description": "PC에 등록한 개발 서버를 폰에서 시작하고 중지해요. 중지는 이 플러그인이 시작한 프로세스만 끝내요.",
+      "icon": "💻",
+      "author": "stDeck",
+      "minAgent": "0.5.11",
+      "sha256": "704e3faa37745cb0d1c3f93bbf2b0cf1dd8a15362a17b7e942edb40d57658f32",
+      "size": 36000,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/dev-servers-1.0.0.zip",
+      "signature": "MEUCICgZju3UULCo+mQ+xc2a0ea0sKEeadsnefXQ5sXOxXo4AiEAuEwD2+a2LTWrMnbnMpd0OC5BXij08pLgN50MrqLLxu8=",
+      "permissions": [
+        "commands"
+      ],
+      "category": "dev",
+      "tags": [
+        "dev server",
+        "npm",
+        "vite"
+      ]
+    },
+    {
       "id": "dev-tools",
       "name": "개발 도구",
       "version": "1.0.1",
@@ -239,6 +284,15 @@
         "podman",
         "ports",
         "build"
+      ],
+      "retired": true,
+      "replacedBy": [
+        "docker",
+        "command",
+        "task-runner",
+        "dev-servers",
+        "services",
+        "workflow-runner"
       ]
     },
     {
@@ -286,6 +340,28 @@
       ]
     },
     {
+      "id": "docker",
+      "name": "Docker",
+      "version": "1.0.0",
+      "description": "Docker·Podman 컨테이너의 상태, CPU, 메모리를 폰에서 보고, 허용하면 시작·중지·다시 시작해요. 꺼진 Docker Desktop도 켤 수 있어요.",
+      "icon": "🐳",
+      "author": "stDeck",
+      "minAgent": "0.5.11",
+      "sha256": "032f191f951a664cf5b5e61a82a41c4128cf148002df6b51cc7cbc4c410b1c41",
+      "size": 27006,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/docker-1.0.0.zip",
+      "signature": "MEYCIQDK2o6Iy7GAmc0e58Vpzk8P9zpj4eMZZlDGj1MWN5U7oAIhAMXRcBYdtmzr4ISVNhtXe4D2Rn6VlcV4xUkqlAR61Y8J",
+      "permissions": [
+        "commands"
+      ],
+      "category": "dev",
+      "tags": [
+        "docker",
+        "podman",
+        "containers"
+      ]
+    },
+    {
       "id": "github",
       "name": "GitHub",
       "version": "1.0.0",
@@ -305,6 +381,26 @@
         "pull request",
         "ci",
         "issues"
+      ]
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab",
+      "version": "1.0.0",
+      "description": "GitLab 위젯. 내가 연 머지 요청과 프로젝트별 최신 파이프라인을 보여줘요. gitlab.com이나 직접 운영하는 서버 모두 돼요. 주소·토큰은 이 PC에만 있고 폰은 항목만 받아요.",
+      "icon": "🦊",
+      "author": "stDeck",
+      "minAgent": "0.5.11",
+      "sha256": "2bb9056b23078ace3703f25375783458e0a02f4c437b50fb55ed3fe58d954686",
+      "size": 31466,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/gitlab-1.0.0.zip",
+      "signature": "MEUCIQDl2hgJDZHsHnFJXhBxJaoTTY/AQQ0N9Fs83a9GEaxpdQIgOlMefa2Ef/+VnGkaVLsjE82JoNs0Htj003w2PQY52P8=",
+      "category": "dev",
+      "tags": [
+        "gitlab",
+        "merge request",
+        "pipeline",
+        "ci"
       ]
     },
     {
@@ -345,6 +441,25 @@
         "smart home",
         "lights",
         "switches"
+      ]
+    },
+    {
+      "id": "jira",
+      "name": "Jira",
+      "version": "1.0.0",
+      "description": "Jira Cloud 이슈 위젯. JQL 필터로 고른 이슈의 키, 요약, 상태, 우선순위를 보여줘요. 사이트·계정·토큰은 이 PC에만 있고 폰은 이슈만 받아요.",
+      "icon": "🎫",
+      "author": "stDeck",
+      "minAgent": "0.5.11",
+      "sha256": "2ca69bd0350cb4dddf8c379cb5c312ea228f8ffc84248704925b7c4dd11ee2a8",
+      "size": 27532,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/jira-1.0.0.zip",
+      "signature": "MEUCIDnYzaA4Ed1EAsgc8WuuObf9mXVWrDbgiiVpKi2thVmEAiEAjjGCig0NQ5njsuNfNNolDTY1t8ZlVFu5qqJan52C/OU=",
+      "category": "productivity",
+      "tags": [
+        "jira",
+        "atlassian",
+        "issues"
       ]
     },
     {
@@ -788,6 +903,24 @@
       ]
     },
     {
+      "id": "linear",
+      "name": "Linear",
+      "version": "1.0.0",
+      "description": "Linear 이슈 위젯. 나에게 배정된 열린 이슈의 식별자, 제목, 상태, 우선순위를 보여줘요. API 키는 이 PC에만 있고 폰은 이슈만 받아요.",
+      "icon": "🔷",
+      "author": "stDeck",
+      "minAgent": "0.5.11",
+      "sha256": "56e7fdcba2f38fbddc46c8bd4d41d4310b584a6dde1d0884e5699062737ff6a4",
+      "size": 28930,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/linear-1.0.0.zip",
+      "signature": "MEYCIQDiLKd0wxSvYZPG4AfJF3aDtTRki3+971uDt+4Y5TrCYAIhAKapSTt7DSW82Bhjzu0YeFbrSeG3IMeZSz5/Vq7so1lG",
+      "category": "productivity",
+      "tags": [
+        "linear",
+        "issues"
+      ]
+    },
+    {
       "id": "llama-swap",
       "name": "llama-swap",
       "version": "1.0.0",
@@ -954,6 +1087,25 @@
         "launch"
       ],
       "category": "media"
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "version": "1.0.0",
+      "description": "Notion 할 일 위젯. 데이터베이스를 할 일 목록으로 보여줘요: 제목, 상태, 마감일. 통합 토큰은 이 PC에만 있고 폰은 할 일만 받아요.",
+      "icon": "🗒️",
+      "author": "stDeck",
+      "minAgent": "0.5.11",
+      "sha256": "e2cad60ed58e1c77ac847a93ad9688c16843f56198e525778e9a5525f06d0843",
+      "size": 34878,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/notion-1.0.0.zip",
+      "signature": "MEQCIEuH9bLThJgcdMjb/7Aa5rtNSTIXprdvTbSdA+8Tl5wvAiBDeWM1F2bRWsZmW5AZ4eYoUdhg1b1cLwik2ay0t1+taw==",
+      "category": "productivity",
+      "tags": [
+        "notion",
+        "todo",
+        "tasks"
+      ]
     },
     {
       "id": "obs",
@@ -1176,6 +1328,28 @@
       ]
     },
     {
+      "id": "services",
+      "name": "PC 서비스",
+      "version": "1.0.0",
+      "description": "등록한 Windows 서비스를 폰에서 시작·중지·다시 시작해요(시스템 권한에 따라 동작). Windows에서만 동작해요.",
+      "icon": "⚙️",
+      "author": "stDeck",
+      "minAgent": "0.5.11",
+      "sha256": "0c31acb35817521998aa69ac207275c7c0975f7a83e8ef721429237caee29c60",
+      "size": 36022,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/services-1.0.0.zip",
+      "signature": "MEUCIBqwe+l7Kw8Ql5zee98jECXfBTZWfcueWQNT3YINXifYAiEAqWhqaUa/ZcnhyiPQ6Gj/wtQH889siVoiFBNbYzfj/ao=",
+      "permissions": [
+        "commands"
+      ],
+      "category": "system",
+      "tags": [
+        "windows",
+        "services",
+        "sc"
+      ]
+    },
+    {
       "id": "spectrum",
       "name": "스펙트럼 막대",
       "version": "1.0.0",
@@ -1237,6 +1411,30 @@
       "tags": [
         "games",
         "friends"
+      ]
+    },
+    {
+      "id": "task-runner",
+      "name": "빌드·스크립트",
+      "version": "1.0.0",
+      "description": "등록한 빌드·테스트 작업과 스크립트를 폰에서 실행하고 결과를 봐요. 스크립트 패드는 컨트롤 덱의 단축키 컨트롤도 실행해요.",
+      "icon": "🛠️",
+      "author": "stDeck",
+      "minAgent": "0.5.11",
+      "sha256": "6d0a8ad4994554d2601084c067278f3e35ea33791a450f06558b39b33ccdf336",
+      "size": 36273,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/task-runner-1.0.0.zip",
+      "signature": "MEQCICIYdVV9+1tafFm8d9IpryIu+Aq35pqARIHaXliutqlZAiAnjUd1LviYGDgB6THp0YhVdkBnhBRVVuE0eIwE8CgtbA==",
+      "permissions": [
+        "commands",
+        "control-deck"
+      ],
+      "category": "dev",
+      "tags": [
+        "build",
+        "test",
+        "tasks",
+        "scripts"
       ]
     },
     {
@@ -1362,6 +1560,13 @@
         "linear",
         "notion",
         "gitlab"
+      ],
+      "retired": true,
+      "replacedBy": [
+        "jira",
+        "linear",
+        "notion",
+        "gitlab"
       ]
     },
     {
@@ -1386,7 +1591,30 @@
         "agent",
         "approval"
       ]
+    },
+    {
+      "id": "workflow-runner",
+      "name": "GitHub 워크플로",
+      "version": "1.0.0",
+      "description": "등록한 GitHub Actions 워크플로를 폰에서 실행해요. 이 PC의 GitHub CLI(gh)로 실행 요청을 보내요.",
+      "icon": "🐙",
+      "author": "stDeck",
+      "minAgent": "0.5.11",
+      "sha256": "70117d5a00973e3324e2eb383cc0ea71846f6af5e2b39a84e771bb1a5f118261",
+      "size": 36056,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/workflow-runner-1.0.0.zip",
+      "signature": "MEQCIDfu57T8eF2tIqZEhkaGeuHzo0RyiVRyXUjVdqjPGK4cAiAnl2i63vswC8AUXzm1y0OgqEVRmeAhI7KZXpZHqz1zCg==",
+      "permissions": [
+        "commands"
+      ],
+      "category": "dev",
+      "tags": [
+        "github",
+        "actions",
+        "workflow",
+        "ci"
+      ]
     }
   ],
-  "updated": "2026-12-09T08:59:30Z"
+  "updated": "2026-12-10T02:05:26Z"
 }
