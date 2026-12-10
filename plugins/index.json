@@ -1522,15 +1522,15 @@
     {
       "id": "whencode",
       "name": "WHENCODE",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "WHENCODE 앱과 연결해요: 열린 대화의 상태(작업 중, 승인 대기)를 보여 주고, 버튼으로 창 보이기, 홈, 분할 보기, 사용량 새로고침, 명령 팔레트 명령(계정 전환 등)을 실행해요. WHENCODE 설정에서 'Stream Deck bridge'를 켜 주세요.",
       "icon": "⌘",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "c2e225db49e0596752734748e29d5bcf4a6b4149a08626b9f4148d007274d0da",
-      "size": 16887,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/whencode-1.0.1.zip",
-      "signature": "MEQCIHJfWkBCTeKE3Xhbyp/O0b5KQ4OZsHwxUS4ERCnFzftmAiA0BFMM1Uep792r+OB/PECyPmww0tKomamL4AdFqZrp1w==",
+      "sha256": "20d0e4bd54a15404946124dab668168b679507985074a3ffafdc91452cdfb5f5",
+      "size": 20135,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/whencode-1.0.2.zip",
+      "signature": "MEUCICXPhFi3stK7pt87cs5S0ruKn8nLsM8xgdv51qu1R4QwAiEAtdsoS8XVj4estzQJHwwWxw7M02Ri2yJDjjnOObKu0Hk=",
       "permissions": [
         "input"
       ],
@@ -1640,5 +1640,5 @@
       ]
     }
   ],
-  "updated": "2026-12-10T02:50:28Z"
+  "updated": "2026-12-10T03:43:40Z"
 }
