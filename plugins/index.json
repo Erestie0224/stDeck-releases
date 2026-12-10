@@ -22,7 +22,9 @@
         "google",
         "quota",
         "usage"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "app-console",
@@ -48,7 +50,9 @@
         "keys",
         "shortcuts",
         "apps"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "camera",
@@ -67,7 +71,9 @@
         "rtsp",
         "cctv",
         "video"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "claude",
@@ -94,7 +100,10 @@
         "quota",
         "usage",
         "cost"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-10",
+      "downloads": 17
     },
     {
       "id": "clipboard-history",
@@ -121,7 +130,9 @@
         "clipboard",
         "copy",
         "paste"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "codex",
@@ -146,7 +157,10 @@
         "gpt",
         "quota",
         "usage"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08",
+      "downloads": 3
     },
     {
       "id": "codexbar",
@@ -168,7 +182,9 @@
         "quota",
         "usage",
         "cost"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "command",
@@ -191,7 +207,10 @@
         "shell",
         "powershell",
         "script"
-      ]
+      ],
+      "added": "2026-12-10",
+      "released": "2026-12-10",
+      "downloads": 1
     },
     {
       "id": "copilot",
@@ -215,7 +234,9 @@
       "tags": [
         "github",
         "approval"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-10"
     },
     {
       "id": "cursor",
@@ -238,7 +259,9 @@
       "tags": [
         "agent",
         "sessions"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "dev-servers",
@@ -260,7 +283,10 @@
         "dev server",
         "npm",
         "vite"
-      ]
+      ],
+      "added": "2026-12-10",
+      "released": "2026-12-10",
+      "downloads": 1
     },
     {
       "id": "dev-tools",
@@ -293,7 +319,9 @@
         "dev-servers",
         "services",
         "workflow-runner"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-10"
     },
     {
       "id": "dictation",
@@ -316,7 +344,9 @@
         "speech",
         "voice",
         "typing"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "discord",
@@ -337,7 +367,9 @@
       "tags": [
         "voice",
         "chat"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "docker",
@@ -359,7 +391,10 @@
         "docker",
         "podman",
         "containers"
-      ]
+      ],
+      "added": "2026-12-10",
+      "released": "2026-12-10",
+      "downloads": 2
     },
     {
       "id": "fork",
@@ -383,7 +418,10 @@
         "commits",
         "fetch",
         "repository"
-      ]
+      ],
+      "added": "2026-12-10",
+      "released": "2026-12-10",
+      "downloads": 2
     },
     {
       "id": "github",
@@ -405,7 +443,9 @@
         "pull request",
         "ci",
         "issues"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-10"
     },
     {
       "id": "gitlab",
@@ -425,7 +465,10 @@
         "merge request",
         "pipeline",
         "ci"
-      ]
+      ],
+      "added": "2026-12-10",
+      "released": "2026-12-10",
+      "downloads": 1
     },
     {
       "id": "grok",
@@ -446,7 +489,9 @@
       "tags": [
         "xai",
         "quota"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-10"
     },
     {
       "id": "home-assistant",
@@ -465,7 +510,9 @@
         "smart home",
         "lights",
         "switches"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "jira",
@@ -484,7 +531,10 @@
         "jira",
         "atlassian",
         "issues"
-      ]
+      ],
+      "added": "2026-12-10",
+      "released": "2026-12-10",
+      "downloads": 1
     },
     {
       "id": "lang-ar",
@@ -504,7 +554,10 @@
         "Arabic",
         "العربية",
         "language"
-      ]
+      ],
+      "added": "2026-12-09",
+      "released": "2026-12-10",
+      "downloads": 4
     },
     {
       "id": "lang-cs",
@@ -524,7 +577,10 @@
         "Czech",
         "Čeština",
         "language"
-      ]
+      ],
+      "added": "2026-12-09",
+      "released": "2026-12-09",
+      "downloads": 4
     },
     {
       "id": "lang-de",
@@ -544,7 +600,10 @@
         "German",
         "Deutsch",
         "language"
-      ]
+      ],
+      "added": "2026-12-09",
+      "released": "2026-12-09",
+      "downloads": 4
     },
     {
       "id": "lang-el",
@@ -564,7 +623,10 @@
         "Greek",
         "Ελληνικά",
         "language"
-      ]
+      ],
+      "added": "2026-12-09",
+      "released": "2026-12-09",
+      "downloads": 4
     },
     {
       "id": "lang-es",
@@ -584,7 +646,10 @@
         "Spanish",
         "Español",
         "language"
-      ]
+      ],
+      "added": "2026-12-09",
+      "released": "2026-12-09",
+      "downloads": 4
     },
     {
       "id": "lang-fr",
@@ -604,7 +669,10 @@
         "French",
         "Français",
         "language"
-      ]
+      ],
+      "added": "2026-12-09",
+      "released": "2026-12-09",
+      "downloads": 4
     },
     {
       "id": "lang-hi",
@@ -624,7 +692,10 @@
         "Hindi",
         "हिन्दी",
         "language"
-      ]
+      ],
+      "added": "2026-12-09",
+      "released": "2026-12-09",
+      "downloads": 4
     },
     {
       "id": "lang-id",
@@ -644,7 +715,10 @@
         "Indonesian",
         "Bahasa Indonesia",
         "language"
-      ]
+      ],
+      "added": "2026-12-09",
+      "released": "2026-12-09",
+      "downloads": 4
     },
     {
       "id": "lang-it",
@@ -664,7 +738,10 @@
         "Italian",
         "Italiano",
         "language"
-      ]
+      ],
+      "added": "2026-12-09",
+      "released": "2026-12-09",
+      "downloads": 4
     },
     {
       "id": "lang-ja",
@@ -684,7 +761,10 @@
         "Japanese",
         "日本語",
         "language"
-      ]
+      ],
+      "added": "2026-12-09",
+      "released": "2026-12-09",
+      "downloads": 4
     },
     {
       "id": "lang-nl",
@@ -704,7 +784,10 @@
         "Dutch",
         "Nederlands",
         "language"
-      ]
+      ],
+      "added": "2026-12-09",
+      "released": "2026-12-09",
+      "downloads": 4
     },
     {
       "id": "lang-pl",
@@ -724,7 +807,10 @@
         "Polish",
         "Polski",
         "language"
-      ]
+      ],
+      "added": "2026-12-09",
+      "released": "2026-12-09",
+      "downloads": 4
     },
     {
       "id": "lang-pt",
@@ -744,7 +830,10 @@
         "Portuguese",
         "Português",
         "language"
-      ]
+      ],
+      "added": "2026-12-09",
+      "released": "2026-12-09",
+      "downloads": 4
     },
     {
       "id": "lang-pt-br",
@@ -764,7 +853,10 @@
         "Portuguese (Brazil)",
         "Português (Brasil)",
         "language"
-      ]
+      ],
+      "added": "2026-12-09",
+      "released": "2026-12-09",
+      "downloads": 4
     },
     {
       "id": "lang-ro",
@@ -784,7 +876,10 @@
         "Romanian",
         "Română",
         "language"
-      ]
+      ],
+      "added": "2026-12-09",
+      "released": "2026-12-09",
+      "downloads": 4
     },
     {
       "id": "lang-ru",
@@ -804,7 +899,10 @@
         "Russian",
         "Русский",
         "language"
-      ]
+      ],
+      "added": "2026-12-09",
+      "released": "2026-12-09",
+      "downloads": 4
     },
     {
       "id": "lang-th",
@@ -824,7 +922,10 @@
         "Thai",
         "ไทย",
         "language"
-      ]
+      ],
+      "added": "2026-12-09",
+      "released": "2026-12-09",
+      "downloads": 4
     },
     {
       "id": "lang-tr",
@@ -844,7 +945,10 @@
         "Turkish",
         "Türkçe",
         "language"
-      ]
+      ],
+      "added": "2026-12-09",
+      "released": "2026-12-09",
+      "downloads": 4
     },
     {
       "id": "lang-uk",
@@ -864,7 +968,10 @@
         "Ukrainian",
         "Українська",
         "language"
-      ]
+      ],
+      "added": "2026-12-09",
+      "released": "2026-12-09",
+      "downloads": 4
     },
     {
       "id": "lang-vi",
@@ -884,7 +991,10 @@
         "Vietnamese",
         "Tiếng Việt",
         "language"
-      ]
+      ],
+      "added": "2026-12-09",
+      "released": "2026-12-09",
+      "downloads": 4
     },
     {
       "id": "lang-zh",
@@ -904,7 +1014,10 @@
         "Chinese",
         "中文 (简体)",
         "language"
-      ]
+      ],
+      "added": "2026-12-09",
+      "released": "2026-12-09",
+      "downloads": 4
     },
     {
       "id": "lang-zh-hant",
@@ -924,7 +1037,10 @@
         "Traditional Chinese",
         "中文（繁體）",
         "language"
-      ]
+      ],
+      "added": "2026-12-09",
+      "released": "2026-12-09",
+      "downloads": 4
     },
     {
       "id": "linear",
@@ -942,7 +1058,10 @@
       "tags": [
         "linear",
         "issues"
-      ]
+      ],
+      "added": "2026-12-10",
+      "released": "2026-12-10",
+      "downloads": 1
     },
     {
       "id": "llama-swap",
@@ -964,7 +1083,9 @@
         "llm",
         "local",
         "model"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-10"
     },
     {
       "id": "logitech",
@@ -985,7 +1106,10 @@
         "battery",
         "mouse",
         "headset"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-09",
+      "downloads": 9
     },
     {
       "id": "lyrics",
@@ -1006,7 +1130,9 @@
       "tags": [
         "music",
         "lrc"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "markets",
@@ -1025,7 +1151,9 @@
         "stocks",
         "exchange rate",
         "crypto"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "meeting",
@@ -1050,7 +1178,9 @@
         "teams",
         "mute",
         "camera"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "mistral-vibe",
@@ -1072,7 +1202,9 @@
       "tags": [
         "mistral",
         "quota"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "mqtt",
@@ -1093,7 +1225,9 @@
       "tags": [
         "iot",
         "broker"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "news",
@@ -1110,7 +1244,10 @@
       "permissions": [
         "launch"
       ],
-      "category": "media"
+      "category": "media",
+      "added": "2026-12-08",
+      "released": "2026-12-09",
+      "downloads": 1
     },
     {
       "id": "notion",
@@ -1129,7 +1266,10 @@
         "notion",
         "todo",
         "tasks"
-      ]
+      ],
+      "added": "2026-12-10",
+      "released": "2026-12-10",
+      "downloads": 1
     },
     {
       "id": "obs",
@@ -1148,7 +1288,9 @@
         "streaming",
         "recording",
         "scenes"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-10"
     },
     {
       "id": "ollama",
@@ -1170,7 +1312,9 @@
         "llm",
         "quota",
         "cloud"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "opencode",
@@ -1192,7 +1336,9 @@
       "tags": [
         "agent",
         "approval"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "pc-listen",
@@ -1213,7 +1359,9 @@
       "tags": [
         "audio",
         "listen"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "pc-screen",
@@ -1238,7 +1386,9 @@
         "screen",
         "monitor",
         "capture"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "phone-mic",
@@ -1263,7 +1413,9 @@
       "tags": [
         "microphone",
         "audio"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "photo-frame",
@@ -1282,7 +1434,9 @@
         "photos",
         "immich",
         "slideshow"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "pi",
@@ -1305,7 +1459,9 @@
       "tags": [
         "agent",
         "gentle shell"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "radio",
@@ -1327,7 +1483,9 @@
         "music",
         "stations",
         "stream"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "razer",
@@ -1349,7 +1507,10 @@
         "mouse",
         "headset",
         "bluetooth"
-      ]
+      ],
+      "added": "2026-12-09",
+      "released": "2026-12-09",
+      "downloads": 2
     },
     {
       "id": "services",
@@ -1371,7 +1532,10 @@
         "windows",
         "services",
         "sc"
-      ]
+      ],
+      "added": "2026-12-10",
+      "released": "2026-12-10",
+      "downloads": 1
     },
     {
       "id": "spectrum",
@@ -1392,7 +1556,9 @@
       "tags": [
         "audio",
         "visualizer"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-10"
     },
     {
       "id": "spotify",
@@ -1414,7 +1580,9 @@
       "tags": [
         "music",
         "playlist"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "steam",
@@ -1435,7 +1603,9 @@
       "tags": [
         "games",
         "friends"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "task-runner",
@@ -1459,7 +1629,10 @@
         "test",
         "tasks",
         "scripts"
-      ]
+      ],
+      "added": "2026-12-10",
+      "released": "2026-12-10",
+      "downloads": 1
     },
     {
       "id": "trackpad",
@@ -1480,7 +1653,9 @@
       "tags": [
         "mouse",
         "touchpad"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-10"
     },
     {
       "id": "upbit",
@@ -1498,7 +1673,9 @@
       "tags": [
         "crypto",
         "bitcoin"
-      ]
+      ],
+      "added": "2026-12-07",
+      "released": "2026-12-08"
     },
     {
       "id": "website-status",
@@ -1517,7 +1694,9 @@
         "uptime",
         "http",
         "monitor"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "whencode",
@@ -1540,7 +1719,10 @@
         "command palette",
         "conversations",
         "account"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-10",
+      "downloads": 8
     },
     {
       "id": "windows-notifications",
@@ -1564,7 +1746,9 @@
       "tags": [
         "notifications",
         "toast"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-08"
     },
     {
       "id": "work-tools",
@@ -1591,7 +1775,9 @@
         "linear",
         "notion",
         "gitlab"
-      ]
+      ],
+      "added": "2026-12-07",
+      "released": "2026-12-08"
     },
     {
       "id": "workbuddy",
@@ -1614,7 +1800,9 @@
       "tags": [
         "agent",
         "approval"
-      ]
+      ],
+      "added": "2026-12-08",
+      "released": "2026-12-09"
     },
     {
       "id": "workflow-runner",
@@ -1637,8 +1825,11 @@
         "actions",
         "workflow",
         "ci"
-      ]
+      ],
+      "added": "2026-12-10",
+      "released": "2026-12-10",
+      "downloads": 1
     }
   ],
-  "updated": "2026-12-10T03:43:40Z"
+  "updated": "2026-12-10T05:28:32Z"
 }
