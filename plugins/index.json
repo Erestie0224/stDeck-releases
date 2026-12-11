@@ -4,15 +4,15 @@
     {
       "id": "adb",
       "name": "ADB",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "PC의 adb(Android Debug Bridge)로 연결된 안드로이드 기기를 폰 패널에서 다뤄요: 기기 목록(USB, Wi-Fi, 승인 필요), PC에서 정한 버튼(화면 켜기·끄기, 홈, 뒤로, 볼륨, 스크린샷을 PC 폴더에 저장, URL 열기, 무선 연결·페어링, 재부팅)과 마지막 출력. 허용하면 adb 명령을 직접 입력해요. stDeck 연결을 끊는 명령은 언제나 막아요. 이 PC에 adb(Platform-Tools)가 있어야 해요.",
       "icon": "🤖",
       "author": "stDeck",
       "minAgent": "0.2.0",
-      "sha256": "c532c374b67da7cebb4f58f81db373892907472eac23e6ca6ab164e601a09ab4",
-      "size": 54860,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/adb-1.0.3.zip",
-      "signature": "MEQCIFPJWg9Q5iOF8+lPaVE4OFeiqQ5yPpDfxG9mzk5TYfF8AiAKU2OU+B83D1btkm6u740PZvHCnfxMV7I5tlwSSjDZfA==",
+      "sha256": "c867f2041a7e76666646ca77d0fa074121006b07f1b8688f2354568ae3972679",
+      "size": 54992,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/adb-1.0.4.zip",
+      "signature": "MEYCIQDIYrnu8UkFxw5y0p/dkpi+uRLiO8LR7K/asqyuo4JaKgIhAJPEzaxC+NAV2ClJ+GUrKuxBnVLqrteupJKVfLcL85SM",
       "permissions": [
         "commands"
       ],
@@ -177,15 +177,15 @@
     {
       "id": "claude",
       "name": "Claude",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "description": "Claude Code를 stDeck에 연결해요: 사용량 한도(5시간·주간)와 실행 중인 세션을 AI 위젯에 보여주고, 훅을 설치하면 Claude Code의 권한 요청과 질문을 폰에서 허용·거부하거나 답하고, 턴이 끝나면 폰에서 답장할 수 있어요. API 가격으로 환산한 Claude 비용 위젯도 있어요. 대화 내용은 켰을 때만 내 폰에 보내요.",
       "icon": "✳️",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "ab33b8b30e24812e4dbeeb93a6d0efc910910b265ebb7f9f71726c2abb5c715f",
-      "size": 105243,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/claude-1.0.7.zip",
-      "signature": "MEUCIQDGFbzcREZvC0IDlUWRNE1jQf5P3Hws9mo+cMUqsyqBEgIgMNymD+2gt0kCpB30LkHFOhlAY3cVuI3uCY5tz5vE1h8=",
+      "sha256": "8321f21e2557bde8c725f442fb762bb4624e5b66d23cc0bcc16e92c01c84dc98",
+      "size": 105894,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/claude-1.0.8.zip",
+      "signature": "MEQCIGMKaZ+lmNPvd6tkH6IZ176NI3kKeAtTybo6F2/iyZ7cAiB1itj4GHWod+6TRhEkCHyYurPsEV/LW/VPVT2KYfJGtA==",
       "permissions": [
         "ai-provider",
         "ai-approvals",
@@ -200,9 +200,9 @@
         "usage",
         "cost"
       ],
+      "downloads": 17,
       "added": "2026-12-08",
-      "released": "2026-12-10",
-      "downloads": 17
+      "released": "2026-12-11"
     },
     {
       "id": "cline",
@@ -307,15 +307,15 @@
     {
       "id": "codex",
       "name": "Codex",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "OpenAI Codex를 stDeck에 연결해요: Codex 사용량(세션 로그, 선택하면 로그인한 Codex CLI의 실시간 값)을 AI 사용량 위젯에, 최근 Codex 세션을 AI 세션 위젯에 보여주고, Codex 훅을 설치하면 Codex가 묻는 권한 요청을 폰에서 허용·거부할 수 있어요. 프롬프트와 도구 인자는 이 PC 밖으로 보내지 않아요.",
       "icon": "🧠",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "773521296faa354de9b6c57b1afbbec6909e4cd76db3c00ead96ac8ab9cc07c9",
-      "size": 118116,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/codex-1.0.1.zip",
-      "signature": "MEUCIQC5SuVesrF9Y8WsZ4ZEZ2sI5GfuogfkuXKtRWUWjRB1+wIgMdO2HgQZFkq1CkZq67RWuZHR3xID0e6CxgKmNZlxbkg=",
+      "sha256": "1ec925da418c57c74aac31e35aad7bd21595a78555c52abe84359216274260f8",
+      "size": 120498,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/codex-1.0.2.zip",
+      "signature": "MEQCIHkmfNF+yb0MdMC5Qj5sUGo4S9UDCKO6gTChuE7VZqCoAiBW2ROB1h6yZrQQmL4ny3dBOuCZf7mr+cVv/P/fhEQLZw==",
       "permissions": [
         "ai-provider",
         "ai-approvals",
@@ -328,9 +328,9 @@
         "quota",
         "usage"
       ],
+      "downloads": 3,
       "added": "2026-12-08",
-      "released": "2026-12-08",
-      "downloads": 3
+      "released": "2026-12-11"
     },
     {
       "id": "codexbar",
@@ -907,15 +907,15 @@
     {
       "id": "kiro",
       "name": "Kiro",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "AWS Kiro(IDE와 Kiro CLI)를 stDeck에 연결해요: 최근 Kiro 세션을 AI 세션 위젯에 보여주고, 훅을 설치하면 Kiro가 묻는 권한 요청을 폰에서 허용·거부할 수 있어요(Kiro CLI 3.4.0, Kiro IDE 1.4.236 이상). 대화 내용과 도구 인수는 이 PC 밖으로 보내지 않아요.",
       "icon": "👻",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "dcc4a03a5ff308b9e97163321bb9e73f3286f01925ae7108e00785f5c26596af",
-      "size": 61114,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/kiro-1.0.0.zip",
-      "signature": "MEUCIQCAdgCFfestT/1XB7M6hF2K+t8xMf9BwAbKA/4h9ekDrQIgWT9DNyqxOO4XmYg92aXbqrCYk9o854KUPiFQQAh+C3k=",
+      "sha256": "afdfb010c9ce118d4eaf9b154011135ef0e768a695c1a12ffb1286a8e728082d",
+      "size": 61887,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/kiro-1.0.1.zip",
+      "signature": "MEQCIHfyMTpG+B1S0cuQpDm3fCR38MUHithTMafxmVPEPmsXAiA8qmboFKq1GwxJ8+nvSAs1DTfvJEqcx1KLMJYAANeAog==",
       "permissions": [
         "ai-provider",
         "ai-approvals",
@@ -929,7 +929,7 @@
         "sessions"
       ],
       "added": "2026-12-10",
-      "released": "2026-12-10"
+      "released": "2026-12-11"
     },
     {
       "id": "klipper",
@@ -2109,15 +2109,15 @@
     {
       "id": "qwen-code",
       "name": "Qwen Code",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Qwen Code를 stDeck에 연결해요: 최근 Qwen Code 세션을 AI 세션 위젯에, 오늘 보낸 요청 수(이 PC의 세션 파일로 센 값)를 AI 사용량 위젯에 보여주고, 훅을 설치하면 Qwen Code가 묻는 권한 요청을 폰에서 허용·거부할 수 있어요. 대화 내용과 도구 인수는 이 PC 밖으로 보내지 않아요.",
       "icon": "🐉",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "ec04963256ea73928bc969e0359c8e7fe81047655b62c7b323dfb0251d4ad70b",
-      "size": 62695,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/qwen-code-1.0.0.zip",
-      "signature": "MEQCIHiYR+YPAWDUGyobny2j7i7z/pRR2RQfZhgULzNuLSoQAiBKTvv9KkSzy/Vw1Ix2ji0mNRD7EbrfUyALCJhmX0R5rA==",
+      "sha256": "c5eec636de0d93766e885e630057280ba1dbb60506adc47c835d0c9f25b5e03e",
+      "size": 63563,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/qwen-code-1.0.1.zip",
+      "signature": "MEUCICvFnW8y3Qul+/eedwRiihUULGNzllUkBvovaCQu9d4UAiEAwyDVnkjPGVFtDyZx5MAXscydreheGP+5OF9gddzRCBk=",
       "permissions": [
         "ai-provider",
         "ai-approvals",
@@ -2131,7 +2131,7 @@
         "quota"
       ],
       "added": "2026-12-10",
-      "released": "2026-12-10"
+      "released": "2026-12-11"
     },
     {
       "id": "radio",
@@ -2702,15 +2702,15 @@
     {
       "id": "workbuddy",
       "name": "WorkBuddy",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "WorkBuddy를 stDeck에 연결해요: 훅을 설치하면 WorkBuddy의 권한 요청과 질문 양식을 폰에서 허용·거부하거나 답하고, 파일을 읽기만 하는 요청은 '항상 허용'으로 기억할 수 있어요. 켜면 진행 중인 채팅을 AI 세션 위젯에 보여주고 작업 진행률, 지난 턴의 변경 사항, 토큰·크레딧 합계도 보여줘요. 채팅 내용은 읽지 않고, 이름과 경로는 켠 것만 내 폰에 보내요.",
       "icon": "🧑‍💻",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "c481ad990ca04e57d6942312820a5e5b97885fe1156e4821c4bca9309b9f5b4a",
-      "size": 74414,
-      "url": "https://raw.githubusercontent.com/ErestieDev/stDeck-releases/main/plugins/workbuddy/workbuddy-1.0.0.zip",
-      "signature": "MEYCIQDs6SB1SFula8ugw27lTKdkIY+u1jeKjzzTMOmjHW4nzAIhAOjRy5lKwfSQJtWF4gXjxSIxTwVZWFEkmupaU1OGRKv3",
+      "sha256": "24fb4de70ef42d6a28de265b8797243b06538d84a6c618374642094614acc5b9",
+      "size": 75805,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/workbuddy-1.0.1.zip",
+      "signature": "MEUCIGY49XChgfd3w/AoBaChvO0S8q2jWdM1ZYhb63ksMm5cAiEA0xE8ObObtk6qqHh1vW/UiIXeD2SsrxlilDUOIaOfau8=",
       "permissions": [
         "ai-provider",
         "ai-approvals",
@@ -2722,7 +2722,7 @@
         "approval"
       ],
       "added": "2026-12-08",
-      "released": "2026-12-09"
+      "released": "2026-12-11"
     },
     {
       "id": "workflow-runner",
@@ -2777,5 +2777,5 @@
       "released": "2026-12-10"
     }
   ],
-  "updated": "2026-12-11T03:32:45Z"
+  "updated": "2026-12-11T04:00:13Z"
 }
