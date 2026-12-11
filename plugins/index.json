@@ -771,15 +771,15 @@
     {
       "id": "gitlab",
       "name": "GitLab",
-      "version": "1.4.0",
-      "description": "GitLab 위젯. 내가 연·리뷰할 머지 요청, 내 이슈, 프로젝트별 파이프라인, 마일스톤, 이슈 보드 중 보고 싶은 것을 골라 리스트나 그리드로, 원하는 크기로 보여줘요. 누르면 GitLab처럼 자세히 봐요: 마일스톤과 이슈 보드는 열로 나눈 보드, 파이프라인은 단계와 작업. gitlab.com이나 직접 운영하는 서버 모두 돼요. 주소·토큰은 이 PC에만 있어요.",
+      "version": "1.5.0",
+      "description": "GitLab 위젯. 내가 연·리뷰할 머지 요청, 내 이슈, 프로젝트별 파이프라인, 마일스톤, 이슈 보드 중 보고 싶은 것을 골라 리스트나 그리드로, 원하는 크기로 보여줘요. 누르면 GitLab처럼 자세히 봐요: 마일스톤과 이슈 보드는 열로 나눈 보드, 파이프라인은 단계와 작업, 작업은 로그까지. gitlab.com이나 직접 운영하는 서버 모두 돼요. 주소·토큰은 이 PC에만 있어요.",
       "icon": "🦊",
       "author": "stDeck",
       "minAgent": "0.5.11",
-      "sha256": "e6abf2dfcd48ec76da74669716aac85332876e95a3b379bc4049cf8176c2a5d8",
-      "size": 88739,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/gitlab-1.4.0.zip",
-      "signature": "MEUCICl3MOUZokF4mohR6A/9BwoMHvHYmZP42lOla4PyK3i8AiEAy/uTAV02bzGwa8zoz6FQWd3haoq4HelsbM3caK2GvE8=",
+      "sha256": "438e810fad0f95dfe6737ccb5a1a37452c36d14ddd40055428ca2c541c00e3ac",
+      "size": 99229,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/gitlab-1.5.0.zip",
+      "signature": "MEQCIFwTsmZGndmzlHmACJ5BWcWD7ahLm6HUf3i1nW+Jcl/QAiAyMmJhPrzpn62F0aa8HJALsDlW6MEfG6O6qoYS7CXChA==",
       "category": "dev",
       "tags": [
         "gitlab",
@@ -2778,5 +2778,5 @@
       "released": "2026-12-10"
     }
   ],
-  "updated": "2026-12-11T08:35:48Z"
+  "updated": "2026-12-11T09:18:12Z"
 }
