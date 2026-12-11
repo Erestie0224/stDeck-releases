@@ -30,15 +30,15 @@
     {
       "id": "amp",
       "name": "Amp",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Sourcegraph Amp CLI를 stDeck에 연결해요: stDeck의 Amp 플러그인 파일을 설치하면 Amp 스레드가 AI 세션 위젯에 보이고, Amp가 명령을 실행하거나 파일을 바꾸기 전에 폰에서 허용·거부할 수 있어요. 대화 내용과 도구 인수는 이 PC 밖으로 보내지 않아요.",
       "icon": "⚡",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "d7cee06e5b5b7cf6716af47e2f1575bf3ab9a60c86a39dbca65ec4bd90f9ddb4",
-      "size": 59809,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/amp-1.0.0.zip",
-      "signature": "MEYCIQC2yUMR7jwzsKGxpmh7/8R3Do92FCnFGLxpRi4wH0g2YgIhAPdr/RoAHPn5FD1pbd0Vz9LOodb6nTwgFM4wnbeRCtDM",
+      "sha256": "75412f9782c1b42459b4fb46387b9852f191e922cbce760f37d8787073086ae1",
+      "size": 62009,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/amp-1.0.1.zip",
+      "signature": "MEYCIQCkmkfNkxzD9JOen94UUT5XVT8NNEcABOnKRk7O9XagmgIhANCTz5NzWREAxfQgrtH0J/W3r5Tmxt3ZDmU4vnkuwcED",
       "permissions": [
         "ai-provider",
         "ai-approvals",
@@ -52,7 +52,7 @@
         "sessions"
       ],
       "added": "2026-12-10",
-      "released": "2026-12-10"
+      "released": "2026-12-11"
     },
     {
       "id": "antigravity",
@@ -177,15 +177,15 @@
     {
       "id": "claude",
       "name": "Claude",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "description": "Claude Code를 stDeck에 연결해요: 사용량 한도(5시간·주간)와 실행 중인 세션을 AI 위젯에 보여주고, 훅을 설치하면 Claude Code의 권한 요청과 질문을 폰에서 허용·거부하거나 답하고, 턴이 끝나면 폰에서 답장할 수 있어요. API 가격으로 환산한 Claude 비용 위젯도 있어요. 대화 내용은 켰을 때만 내 폰에 보내요.",
       "icon": "✳️",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "8321f21e2557bde8c725f442fb762bb4624e5b66d23cc0bcc16e92c01c84dc98",
-      "size": 105894,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/claude-1.0.8.zip",
-      "signature": "MEQCIGMKaZ+lmNPvd6tkH6IZ176NI3kKeAtTybo6F2/iyZ7cAiB1itj4GHWod+6TRhEkCHyYurPsEV/LW/VPVT2KYfJGtA==",
+      "sha256": "e9c7720c3003913211074a7ebd615cb60daec4744ba88f6c48a523262c9ef535",
+      "size": 106844,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/claude-1.0.9.zip",
+      "signature": "MEUCIC1OMV+TRYRvJzHAq4I/S4xpZx9uItnLldHAzFAEbYJ7AiEAhk4AxPZqt3pyoXOO+z5oF7uyxpRg6b9yntUZJqGiCeE=",
       "permissions": [
         "ai-provider",
         "ai-approvals",
@@ -307,15 +307,15 @@
     {
       "id": "codex",
       "name": "Codex",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": "OpenAI Codex를 stDeck에 연결해요: Codex 사용량(세션 로그, 선택하면 로그인한 Codex CLI의 실시간 값)을 AI 사용량 위젯에, 최근 Codex 세션을 AI 세션 위젯에 보여주고, Codex 훅을 설치하면 Codex가 묻는 권한 요청을 폰에서 허용·거부할 수 있어요. 프롬프트와 도구 인자는 이 PC 밖으로 보내지 않아요.",
       "icon": "🧠",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "1ec925da418c57c74aac31e35aad7bd21595a78555c52abe84359216274260f8",
-      "size": 120498,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/codex-1.0.2.zip",
-      "signature": "MEQCIHkmfNF+yb0MdMC5Qj5sUGo4S9UDCKO6gTChuE7VZqCoAiBW2ROB1h6yZrQQmL4ny3dBOuCZf7mr+cVv/P/fhEQLZw==",
+      "sha256": "ebac2a2ce1a5d085b4d180194fef64b527d76e07cbab601ef2017bb357daf420",
+      "size": 122623,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/codex-1.0.3.zip",
+      "signature": "MEYCIQDGmfVK7aU68Y38yNNuxzwLaa4BARmVQTebhN+c48AdoQIhAKjTVmuY3uBffhy6Xvf0XhmUuEVebRcM626FTSzM4mqL",
       "permissions": [
         "ai-provider",
         "ai-approvals",
@@ -385,15 +385,15 @@
     {
       "id": "copilot",
       "name": "GitHub Copilot CLI",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "GitHub Copilot CLI의 권한 요청(명령 실행, 파일 편집·생성, 웹 페이지 가져오기…)을 폰의 승인 카드로 받아 허용·거부해요. Copilot CLI의 permissionRequest 훅에 stDeck의 copilot-cli-bridge.py를 연결해야 해요(docs/COPILOT-CLI.md). WSL2(NAT)의 Copilot CLI는 Wi-Fi 웹훅 키로 요청을 보낼 수 있지만, 결정은 폰에서만 해요.",
       "icon": "🤝",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "2f72516f4c563c0c4eb522a6029c5a036bcf44a45ee240f33708ce48a1df2b69",
-      "size": 15668,
-      "url": "https://raw.githubusercontent.com/ErestieDev/stDeck-releases/main/plugins/copilot/copilot-1.0.0.zip",
-      "signature": "MEYCIQDE5Lnm9zeuiOeCX38gZ+EaXib9Q2SvbeghMCeHpt9VwAIhANv1ii92dK0mIdWlbGC83tKGjF4NsHQ5xSE8PYhODqE5",
+      "sha256": "adf120f80d1a8f243dddfa773f0350c08c160bdfc93e509bc7783e01f1525d1a",
+      "size": 17503,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/copilot-1.0.1.zip",
+      "signature": "MEUCIAR8e0YveQeMFXzO1d1rWU2ZlvXYZnmTNOrxTpxyhqCtAiEA1Zzx2C7M3ltqGCMM38NtXw6mug+3PKBL8v25VuFEeto=",
       "permissions": [
         "ai-provider",
         "ai-approvals",
@@ -406,7 +406,7 @@
         "approval"
       ],
       "added": "2026-12-08",
-      "released": "2026-12-10"
+      "released": "2026-12-11"
     },
     {
       "id": "creality",
@@ -434,15 +434,15 @@
     {
       "id": "cursor",
       "name": "Cursor",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Cursor 에이전트를 stDeck에 연결해요: 최근 에이전트 채팅을 AI 세션 위젯에 보여주고(선택, WSL 포함), Cursor 훅을 설치하면 에이전트가 실행하려는 셸 명령과 MCP 도구 호출을 폰에서 허용·거부할 수 있어요. 채팅 내용은 읽지 않고 이 PC 밖으로 보내지 않아요.",
       "icon": "🖱️",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "46eb17c202bd30723cdb5c3ddaa9b3e5a22b1e0fc8090028761fd9298589e073",
-      "size": 33447,
-      "url": "https://raw.githubusercontent.com/ErestieDev/stDeck-releases/main/plugins/cursor/cursor-1.0.0.zip",
-      "signature": "MEYCIQDzy0hHvGKh6fCeZ8Q7vn+Sw2CThk0/TxPCaZXhXpEPzwIhAOsNVDDfJG27t2p4INOZlq6EM28xyw8ckvgoNTIkmMX7",
+      "sha256": "34232529630ee7aad628738dd02936ef4147dc929207498d110da3a63c2a3868",
+      "size": 34617,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/cursor-1.0.1.zip",
+      "signature": "MEQCIGtTlsGcyK7fT/+l4jcdY4A60ps6vzs5DxcYkj/qdRkrAiAxdU4WGVeitm3T8GHgu04nmvF6YfYghfc4Ecro96mRYA==",
       "permissions": [
         "ai-provider",
         "ai-approvals",
@@ -454,7 +454,7 @@
         "sessions"
       ],
       "added": "2026-12-08",
-      "released": "2026-12-08"
+      "released": "2026-12-11"
     },
     {
       "id": "dev-servers",
@@ -694,15 +694,15 @@
     {
       "id": "gemini-cli",
       "name": "Gemini CLI",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Google Gemini CLI를 stDeck에 연결해요: 최근 Gemini CLI 세션을 AI 세션 위젯에, 오늘 보낸 요청 수(이 PC의 세션 파일로 센 값)를 AI 사용량 위젯에 보여주고, 훅을 설치하면 Gemini CLI가 셸 명령·파일 쓰기·MCP 도구를 실행하기 전에 폰에서 거부할 수 있어요. 대화 내용과 도구 인수는 이 PC 밖으로 보내지 않아요.",
       "icon": "♊",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "a9c61ed71fa67e0b76ad0f223023c6ece99c8dd4a0b2ce74b4babfa8edbe649a",
-      "size": 65107,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/gemini-cli-1.0.0.zip",
-      "signature": "MEUCIQC4+Qbh+5OfqdFYttPzpEg9pqC+k7TBt8NUZQgvyHnchQIgMkfYPaxC4GWxddw3ndxK2ehLMyzH89kISLkRBiYfPSs=",
+      "sha256": "2449546df1cce373b6450705b09ebee6938af103c935821a8134df426d9ea9c8",
+      "size": 67029,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/gemini-cli-1.0.1.zip",
+      "signature": "MEQCIBxwsdVnx3CMr0MUEr8hIGPNvwap3k+W1eIPoEX5lA86AiA1OdwQBobMX4coVrP/DED9WMOzmvXgkmcTw0WpWeydKw==",
       "permissions": [
         "ai-provider",
         "ai-approvals",
@@ -716,7 +716,7 @@
         "quota"
       ],
       "added": "2026-12-10",
-      "released": "2026-12-10"
+      "released": "2026-12-11"
     },
     {
       "id": "github",
@@ -907,15 +907,15 @@
     {
       "id": "kiro",
       "name": "Kiro",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "AWS Kiro(IDE와 Kiro CLI)를 stDeck에 연결해요: 최근 Kiro 세션을 AI 세션 위젯에 보여주고, 훅을 설치하면 Kiro가 묻는 권한 요청을 폰에서 허용·거부할 수 있어요(Kiro CLI 3.4.0, Kiro IDE 1.4.236 이상). 대화 내용과 도구 인수는 이 PC 밖으로 보내지 않아요.",
       "icon": "👻",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "afdfb010c9ce118d4eaf9b154011135ef0e768a695c1a12ffb1286a8e728082d",
-      "size": 61887,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/kiro-1.0.1.zip",
-      "signature": "MEQCIHfyMTpG+B1S0cuQpDm3fCR38MUHithTMafxmVPEPmsXAiA8qmboFKq1GwxJ8+nvSAs1DTfvJEqcx1KLMJYAANeAog==",
+      "sha256": "192b14dd78193429af2d14def26ad929e32d90aff64f51873982481d411fbd22",
+      "size": 63426,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/kiro-1.0.2.zip",
+      "signature": "MEYCIQDQEV4y8dLvObNs8i4y5lCSVCX6G1P1+Sb7w+1p7WbTHwIhALJ2TiANTUfr3b0CL8/uy/uZ/F1TqhtFciAC/KdZ0Feg",
       "permissions": [
         "ai-provider",
         "ai-approvals",
@@ -1890,15 +1890,15 @@
     {
       "id": "opencode",
       "name": "OpenCode",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "OpenCode의 권한 요청과 에이전트 질문을 폰에서 답하고, 최근 OpenCode 세션을 AI 세션 위젯에 보여줘요. 이 PC(와 켜 둔 WSL)에서 실행 중인 OpenCode 백그라운드 서비스의 로컬 주소로만 이야기해요. 프롬프트·답변·도구 인수는 가져오지 않아요.",
       "icon": "⌨️",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "3d49e1ef62379975efb90dce3972142df2464228034d1c1c35d32b81b78b2c72",
-      "size": 35682,
-      "url": "https://raw.githubusercontent.com/ErestieDev/stDeck-releases/main/plugins/opencode/opencode-1.0.0.zip",
-      "signature": "MEUCIHmALOoDniNTAEt4haYxe15ILQRNhmxDRIFgPUEjauJ5AiEAhk7bbGozhZtI+oQm5Xv4750XvheDuG5mieee2eNX7Gg=",
+      "sha256": "43e679de3db37456549908f10e98ab2580e85da8df5efed82c53cc49d8eca8ad",
+      "size": 36598,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/opencode-1.0.1.zip",
+      "signature": "MEUCIFrX0GtiOpS5uUOZK62HSZL0MQ3xG3XViEuDn8++2pcgAiEAvieBjJ+Z/95jiq9ojKA6RlbwvG3eCA46TUKcXEeLCMI=",
       "permissions": [
         "ai-provider",
         "ai-approvals"
@@ -1909,7 +1909,7 @@
         "approval"
       ],
       "added": "2026-12-08",
-      "released": "2026-12-08"
+      "released": "2026-12-11"
     },
     {
       "id": "parcel-tracking",
@@ -2061,15 +2061,15 @@
     {
       "id": "pi",
       "name": "Pi · Gentle Shell",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Pi 코딩 에이전트와 Gentle Shell을 stDeck에 연결해요: 최근 세션을 AI 세션 위젯에 보여주고(선택), 훅(작은 Pi 확장 파일)을 설치하면 bash·write·edit 도구 호출을 폰에서 거부할 수 있어요. 세션의 메타데이터와 토큰 수만 읽고, 프롬프트·답변·도구 인자는 보여주거나 보내지 않아요.",
       "icon": "π",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "4e8c804f03300523f3972f51a769220a7aad3ffe8b62b885ec46f00b42ec56ea",
-      "size": 30125,
-      "url": "https://raw.githubusercontent.com/ErestieDev/stDeck-releases/main/plugins/pi/pi-1.0.0.zip",
-      "signature": "MEUCICArO6ySphfihfKInIk9/EDl/NLEUAIhV2oQvKQ5UcZxAiEAxPuQOAr/OonwuzwLL9aotzT6qgXi9sGCOiPzkeIT0lo=",
+      "sha256": "42304d06dff16638ae12b1091fd32046eba562bd548d1f5ba6211c1b1345e717",
+      "size": 31317,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/pi-1.0.1.zip",
+      "signature": "MEYCIQCvTCqDK5y8qJIEw1abjOvyy6pAj9Pz3D7+7Xvw+BXBYgIhAPF80zwFQKqkaAZLovFMf+27Cbuq/nUdOJBR2Jnjb6rq",
       "permissions": [
         "ai-provider",
         "ai-approvals",
@@ -2081,7 +2081,7 @@
         "gentle shell"
       ],
       "added": "2026-12-08",
-      "released": "2026-12-08"
+      "released": "2026-12-11"
     },
     {
       "id": "prusa",
@@ -2109,15 +2109,15 @@
     {
       "id": "qwen-code",
       "name": "Qwen Code",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "Qwen Code를 stDeck에 연결해요: 최근 Qwen Code 세션을 AI 세션 위젯에, 오늘 보낸 요청 수(이 PC의 세션 파일로 센 값)를 AI 사용량 위젯에 보여주고, 훅을 설치하면 Qwen Code가 묻는 권한 요청을 폰에서 허용·거부할 수 있어요. 대화 내용과 도구 인수는 이 PC 밖으로 보내지 않아요.",
       "icon": "🐉",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "c5eec636de0d93766e885e630057280ba1dbb60506adc47c835d0c9f25b5e03e",
-      "size": 63563,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/qwen-code-1.0.1.zip",
-      "signature": "MEUCICvFnW8y3Qul+/eedwRiihUULGNzllUkBvovaCQu9d4UAiEAwyDVnkjPGVFtDyZx5MAXscydreheGP+5OF9gddzRCBk=",
+      "sha256": "cd51da585a721a5feca02e87a84380fa46d28f3955906191029958e593f89636",
+      "size": 65068,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/qwen-code-1.0.2.zip",
+      "signature": "MEQCICQc9u+ZL9sIbGUjio4srsyS31XThcwdPK6WjdY1SS4+AiBnhIhpcXu+JavMaFrcDELnaKdIIAlJLrqFZy4wxGB5qw==",
       "permissions": [
         "ai-provider",
         "ai-approvals",
@@ -2702,15 +2702,15 @@
     {
       "id": "workbuddy",
       "name": "WorkBuddy",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "WorkBuddy를 stDeck에 연결해요: 훅을 설치하면 WorkBuddy의 권한 요청과 질문 양식을 폰에서 허용·거부하거나 답하고, 파일을 읽기만 하는 요청은 '항상 허용'으로 기억할 수 있어요. 켜면 진행 중인 채팅을 AI 세션 위젯에 보여주고 작업 진행률, 지난 턴의 변경 사항, 토큰·크레딧 합계도 보여줘요. 채팅 내용은 읽지 않고, 이름과 경로는 켠 것만 내 폰에 보내요.",
       "icon": "🧑‍💻",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "24fb4de70ef42d6a28de265b8797243b06538d84a6c618374642094614acc5b9",
-      "size": 75805,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/workbuddy-1.0.1.zip",
-      "signature": "MEUCIGY49XChgfd3w/AoBaChvO0S8q2jWdM1ZYhb63ksMm5cAiEA0xE8ObObtk6qqHh1vW/UiIXeD2SsrxlilDUOIaOfau8=",
+      "sha256": "107e729724cf8032cbec8922dd7c5f9330261e2c838e4306933c2207292d96ed",
+      "size": 76781,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/workbuddy-1.0.2.zip",
+      "signature": "MEUCIC6R1Lj6XaiYvh23IpLhytDp5S/f+uqPeQMQypG5dKvHAiEA1fct2QOAKkl3c0FPpWFdzbuRoNBXWxCorqkEnYzfZ7Y=",
       "permissions": [
         "ai-provider",
         "ai-approvals",
@@ -2777,5 +2777,5 @@
       "released": "2026-12-10"
     }
   ],
-  "updated": "2026-12-11T04:00:13Z"
+  "updated": "2026-12-11T04:58:53Z"
 }
