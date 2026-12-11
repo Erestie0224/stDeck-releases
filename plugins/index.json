@@ -771,25 +771,27 @@
     {
       "id": "gitlab",
       "name": "GitLab",
-      "version": "1.0.0",
-      "description": "GitLab 위젯. 내가 연 머지 요청과 프로젝트별 최신 파이프라인을 보여줘요. gitlab.com이나 직접 운영하는 서버 모두 돼요. 주소·토큰은 이 PC에만 있고 폰은 항목만 받아요.",
+      "version": "1.1.0",
+      "description": "GitLab 위젯. 내가 연 머지 요청, 리뷰를 요청받은 머지 요청, 나에게 배정된 이슈, 프로젝트별 최신 파이프라인, 진행 중인 마일스톤 중 보고 싶은 것을 위젯마다 골라요. gitlab.com이나 직접 운영하는 서버 모두 돼요. 주소·토큰은 이 PC에만 있고 폰은 항목만 받아요.",
       "icon": "🦊",
       "author": "stDeck",
       "minAgent": "0.5.11",
-      "sha256": "2bb9056b23078ace3703f25375783458e0a02f4c437b50fb55ed3fe58d954686",
-      "size": 31466,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/gitlab-1.0.0.zip",
-      "signature": "MEUCIQDl2hgJDZHsHnFJXhBxJaoTTY/AQQ0N9Fs83a9GEaxpdQIgOlMefa2Ef/+VnGkaVLsjE82JoNs0Htj003w2PQY52P8=",
+      "sha256": "34fa041c9467e9b4e2437a72bc57ecd64c892a093fed5e405b44cdf161d2925e",
+      "size": 37052,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/gitlab-1.1.0.zip",
+      "signature": "MEUCIAXukm6fby/eag2M3tJN9qgUCNYKCUPDWC0RtC2yVDLnAiEAohJaaFM7wGvuhCHVNn8ypZ3Dz/x4DO6tHcQ8N+NHskk=",
       "category": "dev",
       "tags": [
         "gitlab",
         "merge request",
         "pipeline",
-        "ci"
+        "ci",
+        "issue",
+        "milestone"
       ],
+      "downloads": 1,
       "added": "2026-12-10",
-      "released": "2026-12-10",
-      "downloads": 1
+      "released": "2026-12-11"
     },
     {
       "id": "grok",
@@ -2775,5 +2777,5 @@
       "released": "2026-12-10"
     }
   ],
-  "updated": "2026-12-11T00:50:59Z"
+  "updated": "2026-12-11T02:45:03Z"
 }
