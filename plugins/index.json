@@ -4,15 +4,15 @@
     {
       "id": "adb",
       "name": "ADB",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "PC의 adb(Android Debug Bridge)로 연결된 안드로이드 기기를 폰 패널에서 다뤄요: 기기 목록(USB, Wi-Fi, 승인 필요), PC에서 정한 버튼(화면 켜기·끄기, 홈, 뒤로, 볼륨, 스크린샷을 PC 폴더에 저장, URL 열기, 무선 연결·페어링, 재부팅)과 마지막 출력. 허용하면 adb 명령을 직접 입력해요. stDeck 연결을 끊는 명령은 언제나 막아요. 이 PC에 adb(Platform-Tools)가 있어야 해요.",
       "icon": "🤖",
       "author": "stDeck",
       "minAgent": "0.2.0",
-      "sha256": "6c5a7519e2cb8d8b0b21c5945008de358d8459b2f6d97edff1bd74d64ca3e271",
-      "size": 48849,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/adb-1.0.1.zip",
-      "signature": "MEYCIQDURmTfnFbKtGqAEGTGFE4xDhNAkE9JnQN3c432aPSWUgIhAIJkv94D2hMGmi73V+s0eO4+GWbXqszDnnVQa6DJH2pF",
+      "sha256": "0d0bef368d24471f45f8d6a033575926c9695cfb26d04f61e0fb105c6f89b86c",
+      "size": 49676,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/adb-1.0.2.zip",
+      "signature": "MEYCIQC8djAWjvgnNZw8TyGBqXUHTOAYkAHgn4CA5j2rthuLzgIhAKEsYEV8ezTbiBLeHanEc75Jw5TPWvF4anc6NyjWbK/H",
       "permissions": [
         "commands"
       ],
@@ -2775,5 +2775,5 @@
       "released": "2026-12-10"
     }
   ],
-  "updated": "2026-12-11T00:26:10Z"
+  "updated": "2026-12-11T00:31:22Z"
 }
